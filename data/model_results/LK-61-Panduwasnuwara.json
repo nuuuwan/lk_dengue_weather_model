@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Panduwasnuwara",
-  "generated_date": "2026-11-28",
+  "generated_date": "2026-11-29",
   "weekly_features": [
     {
       "week": "2026-03-16",
@@ -8,7 +8,7 @@
       "max_temp": 35.6286,
       "min_temp": 23.1857,
       "R_lag10": 27.4,
-      "MT_lag16": 27.05,
+      "MT_lag16": 29.1,
       "mT_lag13": 22.4571
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "week": "2026-11-23",
-      "rainfall": 135.3,
-      "max_temp": 30.55,
+      "rainfall": 135.6,
+      "max_temp": 30.4143,
       "min_temp": 23.5,
       "R_lag10": 74.2,
       "MT_lag16": 29.7571,

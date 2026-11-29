@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Uduvil",
-  "generated_date": "2026-11-28",
+  "generated_date": "2026-11-29",
   "weekly_features": [
     {
       "week": "2026-03-16",
@@ -8,7 +8,7 @@
       "max_temp": 32.6143,
       "min_temp": 24.2714,
       "R_lag10": 55.4,
-      "MT_lag16": 27.15,
+      "MT_lag16": 27.5,
       "mT_lag13": 23.2571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-23",
-      "rainfall": 68.4,
-      "max_temp": 29.2,
-      "min_temp": 24.9333,
+      "rainfall": 69.7,
+      "max_temp": 29.2286,
+      "min_temp": 24.9857,
       "R_lag10": 23.2,
       "MT_lag16": 33.1286,
       "mT_lag13": 27.5429

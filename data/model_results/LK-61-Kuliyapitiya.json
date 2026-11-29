@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Kuliyapitiya",
-  "generated_date": "2026-11-28",
+  "generated_date": "2026-11-29",
   "weekly_features": [
     {
       "week": "2026-03-16",
@@ -8,7 +8,7 @@
       "max_temp": 35.0714,
       "min_temp": 23.1,
       "R_lag10": 26.0,
-      "MT_lag16": 27.45,
+      "MT_lag16": 29.4,
       "mT_lag13": 22.6429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-23",
-      "rainfall": 117.1,
-      "max_temp": 30.8667,
-      "min_temp": 23.7167,
+      "rainfall": 118.2,
+      "max_temp": 30.7143,
+      "min_temp": 23.7286,
       "R_lag10": 92.3,
       "MT_lag16": 29.7,
       "mT_lag13": 24.6
