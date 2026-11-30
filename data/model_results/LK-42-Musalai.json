@@ -1,16 +1,7 @@
 {
   "region_id": "LK-42-Musalai",
-  "generated_date": "2026-11-29",
+  "generated_date": "2026-11-30",
   "weekly_features": [
-    {
-      "week": "2026-03-16",
-      "rainfall": 16.4,
-      "max_temp": 33.0571,
-      "min_temp": 23.4143,
-      "R_lag10": 25.1,
-      "MT_lag16": 29.0,
-      "mT_lag13": 22.2429
-    },
     {
       "week": "2026-03-23",
       "rainfall": 2.8,
@@ -334,6 +325,15 @@
       "R_lag10": 18.8,
       "MT_lag16": 31.5143,
       "mT_lag13": 26.7714
+    },
+    {
+      "week": "2026-11-30",
+      "rainfall": 0.2,
+      "max_temp": 30.4,
+      "min_temp": 22.9,
+      "R_lag10": 1.9,
+      "MT_lag16": 31.7,
+      "mT_lag13": 27.0286
     }
   ]
 }

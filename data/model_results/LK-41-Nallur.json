@@ -1,16 +1,7 @@
 {
   "region_id": "LK-41-Nallur",
-  "generated_date": "2026-11-29",
+  "generated_date": "2026-11-30",
   "weekly_features": [
-    {
-      "week": "2026-03-16",
-      "rainfall": 23.9,
-      "max_temp": 32.3857,
-      "min_temp": 25.0143,
-      "R_lag10": 46.4,
-      "MT_lag16": 27.8,
-      "mT_lag13": 23.3714
-    },
     {
       "week": "2026-03-23",
       "rainfall": 0.5,
@@ -334,6 +325,15 @@
       "R_lag10": 24.4,
       "MT_lag16": 31.7,
       "mT_lag13": 27.5286
+    },
+    {
+      "week": "2026-11-30",
+      "rainfall": 3.5,
+      "max_temp": 28.6,
+      "min_temp": 24.4,
+      "R_lag10": 4.7,
+      "MT_lag16": 30.5286,
+      "mT_lag13": 27.7571
     }
   ]
 }
