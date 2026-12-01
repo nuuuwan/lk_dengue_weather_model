@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Mulatiyana",
-  "generated_date": "2026-11-30",
+  "generated_date": "2026-12-01",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 34.6714,
       "min_temp": 22.3429,
       "R_lag10": 14.3,
-      "MT_lag16": 30.7286,
+      "MT_lag16": 31.0167,
       "mT_lag13": 21.0
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 0.4,
-      "max_temp": 32.0,
-      "min_temp": 22.7,
+      "rainfall": 7.4,
+      "max_temp": 32.35,
+      "min_temp": 22.65,
       "R_lag10": 115.2,
       "MT_lag16": 28.9714,
       "mT_lag13": 23.9429

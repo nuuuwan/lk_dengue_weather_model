@@ -1,6 +1,6 @@
 {
   "region_id": "LK-12-Seeduwa",
-  "generated_date": "2026-11-30",
+  "generated_date": "2026-12-01",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 33.3286,
       "min_temp": 24.3,
       "R_lag10": 19.1,
-      "MT_lag16": 30.2143,
+      "MT_lag16": 30.3333,
       "mT_lag13": 22.7143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 0.0,
-      "max_temp": 30.7,
-      "min_temp": 23.8,
+      "rainfall": 3.6,
+      "max_temp": 31.3,
+      "min_temp": 23.75,
       "R_lag10": 141.6,
       "MT_lag16": 29.3143,
       "mT_lag13": 25.8571
