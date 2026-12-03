@@ -1,6 +1,6 @@
 {
   "region_id": "LK-91-Kahawaththa",
-  "generated_date": "2026-12-01",
+  "generated_date": "2026-12-03",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 35.6857,
       "min_temp": 22.1714,
       "R_lag10": 5.0,
-      "MT_lag16": 30.3167,
+      "MT_lag16": 30.125,
       "mT_lag13": 21.0286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 3.4,
-      "max_temp": 32.15,
-      "min_temp": 22.15,
+      "rainfall": 16.2,
+      "max_temp": 31.0,
+      "min_temp": 22.825,
       "R_lag10": 147.7,
       "MT_lag16": 28.0429,
       "mT_lag13": 23.0143

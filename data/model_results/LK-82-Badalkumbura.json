@@ -1,6 +1,6 @@
 {
   "region_id": "LK-82-Badalkumbura",
-  "generated_date": "2026-12-01",
+  "generated_date": "2026-12-03",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 31.4,
       "min_temp": 20.1143,
       "R_lag10": 7.0,
-      "MT_lag16": 28.3833,
+      "MT_lag16": 28.15,
       "mT_lag13": 20.9571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 8.6,
-      "max_temp": 29.65,
-      "min_temp": 20.75,
+      "rainfall": 21.7,
+      "max_temp": 28.9,
+      "min_temp": 21.675,
       "R_lag10": 43.8,
       "MT_lag16": 31.2286,
       "mT_lag13": 22.8
