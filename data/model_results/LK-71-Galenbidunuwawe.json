@@ -1,6 +1,6 @@
 {
   "region_id": "LK-71-Galenbidunuwawe",
-  "generated_date": "2026-12-03",
+  "generated_date": "2026-12-04",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 34.1143,
       "min_temp": 23.0714,
       "R_lag10": 9.0,
-      "MT_lag16": 29.1,
+      "MT_lag16": 28.8333,
       "mT_lag13": 21.5143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 52.0,
-      "max_temp": 28.525,
-      "min_temp": 23.35,
+      "rainfall": 64.2,
+      "max_temp": 28.36,
+      "min_temp": 23.34,
       "R_lag10": 14.7,
       "MT_lag16": 34.3857,
       "mT_lag13": 25.7429

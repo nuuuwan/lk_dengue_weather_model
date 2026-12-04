@@ -4,7 +4,7 @@ Dengue outbreak weather-risk model for Sri Lanka MOH regions.
 
 > 📖 **Methodology:** [README.methodology.md](README.methodology.md)
 
-_Last updated: 3 December 2026 · 333 regions with model results._
+_Last updated: 4 December 2026 · 333 regions with model results._
 
 ---
 
@@ -40,10 +40,10 @@ Sorted by composite weather-risk score (descending).
 | Pelmadulla | LK-91 | 1.30 | 235.5 | 29.1 | 23.3 |
 | Mahaoya | LK-52 | 1.27 | 17.2 | 36.0 | 26.3 |
 | Kataragama | LK-82 | 1.27 | 22.9 | 36.3 | 25.9 |
-| Karaithivu | LK-52 | 1.26 | 51.3 | 34.4 | 26.2 |
 | Ampara | LK-52 | 1.26 | 42.0 | 34.9 | 26.2 |
-| Ninthavur | LK-52 | 1.26 | 51.3 | 34.4 | 26.2 |
 | Lahugala | LK-52 | 1.26 | 16.6 | 36.1 | 26.2 |
+| Ninthavur | LK-52 | 1.26 | 51.3 | 34.4 | 26.2 |
+| Karaithivu | LK-52 | 1.26 | 51.3 | 34.4 | 26.2 |
 | Ingiriya | LK-13 | 1.25 | 223.9 | 29.2 | 23.5 |
 | Madurawala | LK-13 | 1.23 | 194.4 | 29.5 | 24.3 |
 

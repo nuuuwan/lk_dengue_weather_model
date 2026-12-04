@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Uva-Paranagama",
-  "generated_date": "2026-12-03",
+  "generated_date": "2026-12-04",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 27.1286,
       "min_temp": 15.5857,
       "R_lag10": 12.7,
-      "MT_lag16": 23.35,
+      "MT_lag16": 23.0667,
       "mT_lag13": 16.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 37.5,
-      "max_temp": 23.4,
-      "min_temp": 17.725,
+      "rainfall": 53.0,
+      "max_temp": 23.18,
+      "min_temp": 17.92,
       "R_lag10": 20.9,
       "MT_lag16": 29.1857,
       "mT_lag13": 19.4143
