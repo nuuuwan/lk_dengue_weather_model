@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Hatharaliyadda",
-  "generated_date": "2026-12-04",
+  "generated_date": "2026-12-05",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 36.0429,
       "min_temp": 21.2714,
       "R_lag10": 6.3,
-      "MT_lag16": 30.8333,
+      "MT_lag16": 30.9,
       "mT_lag13": 19.5429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 51.8,
-      "max_temp": 30.72,
-      "min_temp": 22.02,
+      "rainfall": 61.2,
+      "max_temp": 30.7,
+      "min_temp": 22.15,
       "R_lag10": 94.2,
       "MT_lag16": 28.6143,
       "mT_lag13": 23.4857
