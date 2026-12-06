@@ -1,6 +1,6 @@
 {
   "region_id": "LK-91-Kuruwita",
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 35.8286,
       "min_temp": 23.0286,
       "R_lag10": 23.9,
-      "MT_lag16": 31.35,
+      "MT_lag16": 31.7,
       "mT_lag13": 21.7429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 37.8,
-      "max_temp": 31.2333,
-      "min_temp": 23.5333,
+      "rainfall": 45.0,
+      "max_temp": 31.1571,
+      "min_temp": 23.5571,
       "R_lag10": 240.3,
       "MT_lag16": 30.0286,
       "mT_lag13": 23.7571

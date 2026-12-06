@@ -1,6 +1,6 @@
 {
   "region_id": "LK-13-Palindanuwara",
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 33.5286,
       "min_temp": 22.4571,
       "R_lag10": 31.1,
-      "MT_lag16": 29.1,
+      "MT_lag16": 30.1,
       "mT_lag13": 21.5286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-11-30",
-      "rainfall": 58.5,
-      "max_temp": 30.35,
-      "min_temp": 23.2167,
+      "rainfall": 70.3,
+      "max_temp": 30.3,
+      "min_temp": 23.2857,
       "R_lag10": 221.6,
       "MT_lag16": 28.2,
       "mT_lag13": 23.6

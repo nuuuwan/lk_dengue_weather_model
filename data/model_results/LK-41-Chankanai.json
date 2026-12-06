@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Chankanai",
-  "generated_date": "2026-12-05",
+  "generated_date": "2026-12-06",
   "weekly_features": [
     {
       "week": "2026-03-23",
@@ -8,7 +8,7 @@
       "max_temp": 32.2857,
       "min_temp": 24.0286,
       "R_lag10": 28.6,
-      "MT_lag16": 29.1,
+      "MT_lag16": 28.5,
       "mT_lag13": 24.0571
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-11-30",
       "rainfall": 44.1,
-      "max_temp": 28.5833,
-      "min_temp": 24.5333,
+      "max_temp": 28.6143,
+      "min_temp": 24.7429,
       "R_lag10": 3.6,
       "MT_lag16": 32.5,
       "mT_lag13": 27.7571
