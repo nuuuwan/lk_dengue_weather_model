@@ -1,16 +1,7 @@
 {
   "region_id": "LK-41-Sandilipay",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 2.1,
-      "max_temp": 32.2857,
-      "min_temp": 24.0286,
-      "R_lag10": 28.6,
-      "MT_lag16": 28.5,
-      "mT_lag13": 24.0571
-    },
     {
       "week": "2026-03-30",
       "rainfall": 2.0,
@@ -334,6 +325,15 @@
       "R_lag10": 3.6,
       "MT_lag16": 32.5,
       "mT_lag13": 27.7571
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 0.0,
+      "max_temp": 28.4,
+      "min_temp": 26.1,
+      "R_lag10": 15.3,
+      "MT_lag16": 32.6,
+      "mT_lag13": 28.1857
     }
   ]
 }

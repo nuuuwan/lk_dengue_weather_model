@@ -1,16 +1,7 @@
 {
   "region_id": "LK-13-Bulathsinhala",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 15.4,
-      "max_temp": 34.0143,
-      "min_temp": 22.8143,
-      "R_lag10": 33.4,
-      "MT_lag16": 31.1,
-      "mT_lag13": 21.5857
-    },
     {
       "week": "2026-03-30",
       "rainfall": 32.7,
@@ -334,6 +325,15 @@
       "R_lag10": 214.5,
       "MT_lag16": 29.3571,
       "mT_lag13": 23.6429
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 13.3,
+      "max_temp": 25.7,
+      "min_temp": 23.3,
+      "R_lag10": 55.2,
+      "MT_lag16": 29.0857,
+      "mT_lag13": 23.5286
     }
   ]
 }

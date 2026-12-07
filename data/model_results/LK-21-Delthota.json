@@ -1,16 +1,7 @@
 {
   "region_id": "LK-21-Delthota",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 0.0,
-      "max_temp": 28.3,
-      "min_temp": 16.9571,
-      "R_lag10": 3.7,
-      "MT_lag16": 24.9,
-      "mT_lag13": 16.7714
-    },
     {
       "week": "2026-03-30",
       "rainfall": 39.7,
@@ -334,6 +325,15 @@
       "R_lag10": 64.3,
       "MT_lag16": 25.1429,
       "mT_lag13": 19.1
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 51.6,
+      "max_temp": 20.2,
+      "min_temp": 19.4,
+      "R_lag10": 71.7,
+      "MT_lag16": 25.5,
+      "mT_lag13": 18.5
     }
   ]
 }

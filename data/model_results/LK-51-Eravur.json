@@ -1,16 +1,7 @@
 {
   "region_id": "LK-51-Eravur",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 1.6,
-      "max_temp": 30.9429,
-      "min_temp": 25.4714,
-      "R_lag10": 37.6,
-      "MT_lag16": 29.3,
-      "mT_lag13": 23.6429
-    },
     {
       "week": "2026-03-30",
       "rainfall": 40.3,
@@ -334,6 +325,15 @@
       "R_lag10": 15.5,
       "MT_lag16": 33.2857,
       "mT_lag13": 26.5571
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 48.9,
+      "max_temp": 26.7,
+      "min_temp": 25.0,
+      "R_lag10": 11.0,
+      "MT_lag16": 32.7286,
+      "mT_lag13": 26.6857
     }
   ]
 }

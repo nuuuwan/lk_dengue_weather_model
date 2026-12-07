@@ -1,16 +1,7 @@
 {
   "region_id": "LK-23-Hanguranketha",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 0.8,
-      "max_temp": 27.9,
-      "min_temp": 17.4571,
-      "R_lag10": 5.9,
-      "MT_lag16": 25.2,
-      "mT_lag13": 17.7143
-    },
     {
       "week": "2026-03-30",
       "rainfall": 32.8,
@@ -334,6 +325,15 @@
       "R_lag10": 40.0,
       "MT_lag16": 28.0143,
       "mT_lag13": 20.3714
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 68.8,
+      "max_temp": 20.7,
+      "min_temp": 20.0,
+      "R_lag10": 46.6,
+      "MT_lag16": 28.4143,
+      "mT_lag13": 19.5857
     }
   ]
 }

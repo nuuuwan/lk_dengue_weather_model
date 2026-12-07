@@ -1,16 +1,7 @@
 {
   "region_id": "LK-31-Baddegama",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 21.7,
-      "max_temp": 32.6857,
-      "min_temp": 23.0143,
-      "R_lag10": 18.3,
-      "MT_lag16": 30.8,
-      "mT_lag13": 21.9143
-    },
     {
       "week": "2026-03-30",
       "rainfall": 31.9,
@@ -334,6 +325,15 @@
       "R_lag10": 144.2,
       "MT_lag16": 28.9429,
       "mT_lag13": 24.7857
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 20.5,
+      "max_temp": 28.3,
+      "min_temp": 23.5,
+      "R_lag10": 29.8,
+      "MT_lag16": 28.9429,
+      "mT_lag13": 24.5571
     }
   ]
 }

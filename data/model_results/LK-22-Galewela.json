@@ -1,16 +1,7 @@
 {
   "region_id": "LK-22-Galewela",
-  "generated_date": "2026-12-06",
+  "generated_date": "2026-12-07",
   "weekly_features": [
-    {
-      "week": "2026-03-23",
-      "rainfall": 0.0,
-      "max_temp": 33.2143,
-      "min_temp": 22.5571,
-      "R_lag10": 9.7,
-      "MT_lag16": 28.5,
-      "mT_lag13": 20.9286
-    },
     {
       "week": "2026-03-30",
       "rainfall": 23.3,
@@ -334,6 +325,15 @@
       "R_lag10": 40.1,
       "MT_lag16": 30.8571,
       "mT_lag13": 24.1714
+    },
+    {
+      "week": "2026-12-07",
+      "rainfall": 37.9,
+      "max_temp": 23.6,
+      "min_temp": 22.3,
+      "R_lag10": 36.9,
+      "MT_lag16": 31.5143,
+      "mT_lag13": 24.3429
     }
   ]
 }
