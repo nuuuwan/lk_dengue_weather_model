@@ -1,6 +1,6 @@
 {
   "region_id": "LK-45-Kandawalai",
-  "generated_date": "2026-12-07",
+  "generated_date": "2026-12-08",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 34.3,
       "min_temp": 24.2857,
       "R_lag10": 16.4,
-      "MT_lag16": 27.2,
+      "MT_lag16": 26.9333,
       "mT_lag13": 23.7857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 0.5,
-      "max_temp": 28.7,
-      "min_temp": 26.2,
+      "rainfall": 15.2,
+      "max_temp": 28.4,
+      "min_temp": 25.6,
       "R_lag10": 21.5,
       "MT_lag16": 35.8714,
       "mT_lag13": 27.9429
