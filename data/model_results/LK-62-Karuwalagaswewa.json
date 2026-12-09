@@ -1,6 +1,6 @@
 {
   "region_id": "LK-62-Karuwalagaswewa",
-  "generated_date": "2026-12-08",
+  "generated_date": "2026-12-09",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 34.2857,
       "min_temp": 23.9571,
       "R_lag10": 6.3,
-      "MT_lag16": 27.95,
+      "MT_lag16": 27.94,
       "mT_lag13": 22.7
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 40.9,
-      "max_temp": 27.0,
-      "min_temp": 23.65,
+      "rainfall": 42.8,
+      "max_temp": 27.7333,
+      "min_temp": 23.7,
       "R_lag10": 44.0,
       "MT_lag16": 32.6857,
       "mT_lag13": 27.0714

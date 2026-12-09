@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Rideemaliyadda",
-  "generated_date": "2026-12-08",
+  "generated_date": "2026-12-09",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 32.8286,
       "min_temp": 22.5714,
       "R_lag10": 7.8,
-      "MT_lag16": 26.5833,
+      "MT_lag16": 26.9,
       "mT_lag13": 21.7143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 100.4,
-      "max_temp": 23.75,
-      "min_temp": 22.4,
+      "rainfall": 151.3,
+      "max_temp": 24.3667,
+      "min_temp": 22.5,
       "R_lag10": 32.1,
       "MT_lag16": 35.8429,
       "mT_lag13": 24.0143

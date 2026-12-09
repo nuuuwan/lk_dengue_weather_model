@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Rattota",
-  "generated_date": "2026-12-08",
+  "generated_date": "2026-12-09",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 29.7143,
       "min_temp": 20.3714,
       "R_lag10": 2.3,
-      "MT_lag16": 24.9667,
+      "MT_lag16": 24.84,
       "mT_lag13": 20.1143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 58.9,
-      "max_temp": 22.4,
-      "min_temp": 21.15,
+      "rainfall": 78.9,
+      "max_temp": 22.6333,
+      "min_temp": 21.1667,
       "R_lag10": 105.1,
       "MT_lag16": 26.3,
       "mT_lag13": 21.5429
