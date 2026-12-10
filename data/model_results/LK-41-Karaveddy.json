@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Karaveddy",
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 32.9857,
       "min_temp": 25.2857,
       "R_lag10": 14.9,
-      "MT_lag16": 26.96,
+      "MT_lag16": 27.175,
       "mT_lag13": 24.4571
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-07",
       "rainfall": 3.0,
-      "max_temp": 28.4,
-      "min_temp": 26.5,
+      "max_temp": 28.525,
+      "min_temp": 26.525,
       "R_lag10": 14.5,
       "MT_lag16": 33.6571,
       "mT_lag13": 28.0286

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Uppuveli",
-  "generated_date": "2026-12-09",
+  "generated_date": "2026-12-10",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 31.8857,
       "min_temp": 24.1714,
       "R_lag10": 17.0,
-      "MT_lag16": 26.96,
+      "MT_lag16": 27.15,
       "mT_lag13": 24.3429
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-07",
       "rainfall": 86.0,
-      "max_temp": 27.1333,
-      "min_temp": 24.4667,
+      "max_temp": 27.5,
+      "min_temp": 24.95,
       "R_lag10": 26.7,
       "MT_lag16": 35.2143,
       "mT_lag13": 25.8714
