@@ -1,6 +1,6 @@
 {
   "region_id": "LK-23-Ragala",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 24.5143,
       "min_temp": 15.0429,
       "R_lag10": 10.4,
-      "MT_lag16": 19.95,
+      "MT_lag16": 20.1333,
       "mT_lag13": 15.0714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 182.5,
-      "max_temp": 18.925,
-      "min_temp": 16.975,
+      "rainfall": 189.5,
+      "max_temp": 19.08,
+      "min_temp": 16.86,
       "R_lag10": 88.8,
       "MT_lag16": 26.9286,
       "mT_lag13": 15.9714

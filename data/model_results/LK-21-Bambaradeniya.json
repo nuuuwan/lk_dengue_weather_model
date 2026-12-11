@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Bambaradeniya",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 31.8143,
       "min_temp": 19.7714,
       "R_lag10": 0.2,
-      "MT_lag16": 27.1,
+      "MT_lag16": 27.3667,
       "mT_lag13": 20.1571
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-07",
       "rainfall": 42.0,
-      "max_temp": 24.75,
-      "min_temp": 21.375,
+      "max_temp": 25.28,
+      "min_temp": 21.24,
       "R_lag10": 76.2,
       "MT_lag16": 27.3143,
       "mT_lag13": 20.1571

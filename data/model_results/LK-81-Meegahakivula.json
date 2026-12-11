@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Meegahakivula",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 33.4714,
       "min_temp": 21.8429,
       "R_lag10": 8.6,
-      "MT_lag16": 27.125,
+      "MT_lag16": 27.1333,
       "mT_lag13": 22.3143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 164.9,
-      "max_temp": 25.35,
-      "min_temp": 23.175,
+      "rainfall": 171.8,
+      "max_temp": 25.72,
+      "min_temp": 23.36,
       "R_lag10": 38.7,
       "MT_lag16": 36.0571,
       "mT_lag13": 23.4857

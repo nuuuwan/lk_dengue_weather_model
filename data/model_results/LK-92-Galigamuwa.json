@@ -1,6 +1,6 @@
 {
   "region_id": "LK-92-Galigamuwa",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 34.2,
       "min_temp": 22.8429,
       "R_lag10": 1.9,
-      "MT_lag16": 28.925,
+      "MT_lag16": 29.1,
       "mT_lag13": 21.9714
     },
     {
@@ -329,7 +329,7 @@
     {
       "week": "2026-12-07",
       "rainfall": 29.9,
-      "max_temp": 27.775,
+      "max_temp": 28.38,
       "min_temp": 23.0,
       "R_lag10": 86.2,
       "MT_lag16": 29.0429,

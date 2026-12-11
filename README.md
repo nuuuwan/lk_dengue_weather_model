@@ -4,7 +4,7 @@ Dengue outbreak weather-risk model for Sri Lanka MOH regions.
 
 > 📖 **Methodology:** [README.methodology.md](README.methodology.md)
 
-_Last updated: 10 December 2026 · 333 regions with model results._
+_Last updated: 11 December 2026 · 333 regions with model results._
 
 ---
 
@@ -39,13 +39,13 @@ Sorted by composite weather-risk score (descending).
 | Lankapura | LK-72 | 1.71 | 31.5 | 35.8 | 26.5 |
 | Rambewa | LK-71 | 1.64 | 35.5 | 35.2 | 26.4 |
 | Giribawa | LK-61 | 1.62 | 42.8 | 33.6 | 26.8 |
-| Galgamuwa | LK-61 | 1.61 | 53.3 | 33.2 | 25.8 |
-| Vavunathivu | LK-51 | 1.61 | 30.3 | 36.2 | 26.1 |
 | Medirigiriya | LK-72 | 1.61 | 33.1 | 35.7 | 26.1 |
+| Vavunathivu | LK-51 | 1.61 | 30.3 | 36.2 | 26.1 |
+| Galgamuwa | LK-61 | 1.61 | 53.3 | 33.2 | 25.8 |
 | Rajanganaya | LK-71 | 1.60 | 42.2 | 33.7 | 26.6 |
 | Polpithigama | LK-61 | 1.59 | 57.0 | 33.3 | 25.3 |
 | Wellawaya | LK-82 | 1.57 | 43.9 | 35.1 | 25.2 |
-| Vavuniya | LK-43 | 1.56 | 29.7 | 35.3 | 26.7 |
+| Manthai East | LK-44 | 1.56 | 29.9 | 34.9 | 27.0 |
 
 > **Note:** Risk scores are weather-only (composite z-score of lagged
 > meteorological predictors). Full GLM-based dengue

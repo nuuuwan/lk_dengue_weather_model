@@ -1,6 +1,6 @@
 {
   "region_id": "LK-82-Bibila",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 32.6714,
       "min_temp": 22.2143,
       "R_lag10": 5.2,
-      "MT_lag16": 27.175,
+      "MT_lag16": 27.1667,
       "mT_lag13": 22.0714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 157.5,
-      "max_temp": 25.325,
-      "min_temp": 22.6,
+      "rainfall": 159.1,
+      "max_temp": 26.02,
+      "min_temp": 22.8,
       "R_lag10": 24.2,
       "MT_lag16": 36.4286,
       "mT_lag13": 24.2571

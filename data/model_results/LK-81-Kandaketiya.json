@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Kandaketiya",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 33.1714,
       "min_temp": 21.5429,
       "R_lag10": 8.6,
-      "MT_lag16": 26.825,
+      "MT_lag16": 26.8333,
       "mT_lag13": 22.0143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 164.9,
-      "max_temp": 25.075,
-      "min_temp": 22.875,
+      "rainfall": 171.8,
+      "max_temp": 25.44,
+      "min_temp": 23.06,
       "R_lag10": 38.7,
       "MT_lag16": 35.7571,
       "mT_lag13": 23.1857

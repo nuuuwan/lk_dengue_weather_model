@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Mawathagama",
-  "generated_date": "2026-12-10",
+  "generated_date": "2026-12-11",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 34.0714,
       "min_temp": 22.4143,
       "R_lag10": 1.9,
-      "MT_lag16": 28.225,
+      "MT_lag16": 28.5,
       "mT_lag13": 21.6286
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-07",
       "rainfall": 33.7,
-      "max_temp": 26.9,
-      "min_temp": 22.475,
+      "max_temp": 27.4,
+      "min_temp": 22.44,
       "R_lag10": 89.9,
       "MT_lag16": 29.4429,
       "mT_lag13": 23.8429
