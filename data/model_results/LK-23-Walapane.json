@@ -1,6 +1,6 @@
 {
   "region_id": "LK-23-Walapane",
-  "generated_date": "2026-12-11",
+  "generated_date": "2026-12-12",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 28.6429,
       "min_temp": 18.7571,
       "R_lag10": 5.1,
-      "MT_lag16": 23.8,
+      "MT_lag16": 23.5,
       "mT_lag13": 19.2143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 187.2,
-      "max_temp": 22.18,
-      "min_temp": 20.24,
+      "rainfall": 208.8,
+      "max_temp": 22.3333,
+      "min_temp": 20.2667,
       "R_lag10": 22.6,
       "MT_lag16": 31.6571,
       "mT_lag13": 20.3143

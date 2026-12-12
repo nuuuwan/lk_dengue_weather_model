@@ -1,6 +1,6 @@
 {
   "region_id": "LK-12-Ja-Ela",
-  "generated_date": "2026-12-11",
+  "generated_date": "2026-12-12",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -8,7 +8,7 @@
       "max_temp": 32.1857,
       "min_temp": 24.4571,
       "R_lag10": 2.0,
-      "MT_lag16": 29.8,
+      "MT_lag16": 29.5,
       "mT_lag13": 23.6857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 20.4,
-      "max_temp": 29.16,
-      "min_temp": 24.0,
+      "rainfall": 29.9,
+      "max_temp": 29.4333,
+      "min_temp": 24.15,
       "R_lag10": 24.4,
       "MT_lag16": 29.2,
       "mT_lag13": 25.4
