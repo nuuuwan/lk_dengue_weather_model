@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Naula",
-  "generated_date": "2026-12-12",
+  "generated_date": "2026-12-13",
   "weekly_features": [
     {
       "week": "2026-03-30",
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-07",
-      "rainfall": 142.6,
-      "max_temp": 25.1667,
-      "min_temp": 22.1833,
+      "rainfall": 150.1,
+      "max_temp": 25.5714,
+      "min_temp": 22.1714,
       "R_lag10": 42.7,
       "MT_lag16": 31.8714,
       "mT_lag13": 24.9286
