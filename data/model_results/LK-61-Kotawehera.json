@@ -1,16 +1,7 @@
 {
   "region_id": "LK-61-Kotawehera",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 31.1,
-      "max_temp": 34.3857,
-      "min_temp": 24.2714,
-      "R_lag10": 7.2,
-      "MT_lag16": 27.6,
-      "mT_lag13": 22.6286
-    },
     {
       "week": "2026-04-06",
       "rainfall": 18.5,
@@ -334,6 +325,15 @@
       "R_lag10": 41.5,
       "MT_lag16": 32.5429,
       "mT_lag13": 26.0571
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 11.4,
+      "max_temp": 30.3,
+      "min_temp": 24.3,
+      "R_lag10": 102.5,
+      "MT_lag16": 32.1571,
+      "mT_lag13": 24.7571
     }
   ]
 }

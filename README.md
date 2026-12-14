@@ -4,7 +4,7 @@ Dengue outbreak weather-risk model for Sri Lanka MOH regions.
 
 > 📖 **Methodology:** [README.methodology.md](README.methodology.md)
 
-_Last updated: 13 December 2026 · 333 regions with model results._
+_Last updated: 14 December 2026 · 333 regions with model results._
 
 ---
 
@@ -26,26 +26,26 @@ Sorted by composite weather-risk score (descending).
 
 | Region | District | Risk Score | Rainfall mm (−10w) | Max Temp °C (−16w) | Min Temp °C (−13w) |
 |---|---|---:|---:|---:|---:|
-| Medawachchiya | LK-71 | 2.09 | 42.6 | 35.3 | 26.7 |
-| Thamankaduwa | LK-72 | 2.08 | 38.9 | 35.5 | 26.9 |
-| Puttalam | LK-62 | 2.07 | 61.0 | 31.8 | 27.3 |
-| Cheddikulam | LK-43 | 2.02 | 39.1 | 35.1 | 27.0 |
-| Thirappane | LK-71 | 1.92 | 49.7 | 34.6 | 25.9 |
-| Kandawalai | LK-45 | 1.85 | 21.5 | 35.9 | 27.9 |
-| Thanamalwila | LK-82 | 1.83 | 49.0 | 34.6 | 25.8 |
-| Kekirawa | LK-71 | 1.77 | 54.5 | 34.3 | 25.3 |
-| Mallavi | LK-44 | 1.76 | 31.5 | 35.0 | 27.2 |
-| Welikanda | LK-72 | 1.73 | 36.2 | 35.6 | 26.2 |
-| Lankapura | LK-72 | 1.71 | 31.5 | 35.8 | 26.5 |
-| Rambewa | LK-71 | 1.64 | 35.5 | 35.2 | 26.4 |
-| Giribawa | LK-61 | 1.62 | 42.8 | 33.6 | 26.8 |
-| Medirigiriya | LK-72 | 1.61 | 33.1 | 35.7 | 26.1 |
-| Vavunathivu | LK-51 | 1.61 | 30.3 | 36.2 | 26.1 |
-| Galgamuwa | LK-61 | 1.61 | 53.3 | 33.2 | 25.8 |
-| Rajanganaya | LK-71 | 1.60 | 42.2 | 33.7 | 26.6 |
-| Polpithigama | LK-61 | 1.59 | 57.0 | 33.3 | 25.3 |
-| Wellawaya | LK-82 | 1.57 | 43.9 | 35.1 | 25.2 |
-| Manthai East | LK-44 | 1.56 | 29.9 | 34.9 | 27.0 |
+| Wellawaya | LK-82 | 2.22 | 97.7 | 35.0 | 24.7 |
+| Ratnapura | LK-91 | 2.19 | 225.4 | 26.3 | 22.0 |
+| Thanamalwila | LK-82 | 2.13 | 104.6 | 34.0 | 24.7 |
+| Girandurukotte | LK-81 | 2.02 | 70.2 | 36.2 | 25.3 |
+| Buttala | LK-82 | 1.98 | 92.4 | 34.9 | 24.6 |
+| Sevanagala | LK-82 | 1.82 | 98.9 | 33.5 | 24.7 |
+| Lahugala | LK-52 | 1.79 | 70.8 | 36.0 | 24.9 |
+| Mahaoya | LK-52 | 1.78 | 56.8 | 36.7 | 25.3 |
+| Anamaduwa | LK-62 | 1.73 | 106.9 | 32.0 | 25.0 |
+| Kataragama | LK-82 | 1.67 | 85.1 | 34.8 | 24.5 |
+| Embilipitiya | LK-91 | 1.66 | 94.6 | 33.7 | 24.6 |
+| Kuruwita | LK-91 | 1.65 | 147.1 | 29.7 | 23.7 |
+| Thamankaduwa | LK-72 | 1.63 | 61.2 | 35.0 | 25.8 |
+| Wilgamuwa | LK-22 | 1.62 | 71.4 | 34.7 | 25.3 |
+| Rajanganaya | LK-71 | 1.59 | 86.3 | 33.2 | 25.2 |
+| Mahiyanganaya | LK-81 | 1.58 | 62.0 | 36.0 | 25.0 |
+| Chenkalady | LK-51 | 1.56 | 45.7 | 36.3 | 25.8 |
+| Minipe | LK-21 | 1.55 | 71.9 | 34.3 | 25.4 |
+| Kotawehera | LK-61 | 1.54 | 102.5 | 32.2 | 24.8 |
+| Dimbulagala | LK-72 | 1.53 | 54.8 | 35.2 | 25.9 |
 
 > **Note:** Risk scores are weather-only (composite z-score of lagged
 > meteorological predictors). Full GLM-based dengue
@@ -59,9 +59,9 @@ Composite weather-risk score vs reported cases/100k (333 regions with available 
 
 | Metric | Value |
 |---|---:|
-| Pearson *r* | -0.1436 |
-| Spearman ρ | -0.2691 |
-| *p*-value (Pearson) | 0.009 |
+| Pearson *r* | -0.1075 |
+| Spearman ρ | -0.24 |
+| *p*-value (Pearson) | 0.050 |
 | Regions (*n*) | 333 |
 
 ![Predicted vs Actual Cases](images/correlation.png)
@@ -74,31 +74,31 @@ Composite weather-risk score vs reported cases/100k (333 regions with available 
 
 | Region | District | Risk Score | Cases/100k |
 |---|---|---:|---:|
-| Medawachchiya | Anuradhapura | 2.09 | 0.0 |
-| Thamankaduwa | Polonnaruwa | 2.08 | 0.0 |
-| Puttalam | Puttalam | 2.07 | 0.0 |
-| Cheddikulam | Vavuniya | 2.02 | 0.0 |
-| Thirappane | Anuradhapura | 1.92 | 0.0 |
-| Kandawalai | Kilinochchi | 1.85 | 0.0 |
-| Thanamalwila | Monaragala | 1.83 | 0.0 |
-| Kekirawa | Anuradhapura | 1.77 | 0.0 |
-| Mallavi | Mullaitivu | 1.76 | 0.0 |
-| Welikanda | Polonnaruwa | 1.73 | 0.0 |
+| Wellawaya | Monaragala | 2.22 | 0.0 |
+| Ratnapura | Ratnapura | 2.19 | 0.0 |
+| Thanamalwila | Monaragala | 2.13 | 0.0 |
+| Girandurukotte | Badulla | 2.02 | 0.0 |
+| Buttala | Monaragala | 1.98 | 0.0 |
+| Sevanagala | Monaragala | 1.82 | 0.0 |
+| Lahugala | Ampara | 1.79 | 0.0 |
+| Mahaoya | Ampara | 1.78 | 0.0 |
+| Anamaduwa | Puttalam | 1.73 | 0.0 |
+| Kataragama | Monaragala | 1.67 | 0.0 |
 
 ### Top 10 False Negatives (low predicted risk, high actual cases)
 
 | Region | District | Risk Score | Cases/100k |
 |---|---|---:|---:|
-| Kundasale | Kandy | -0.94 | 34.0 |
-| Udunuwara | Kandy | -1.27 | 21.2 |
-| Pitakotte | Colombo | -0.95 | 21.1 |
-| Menikhinna | Kandy | -1.11 | 20.8 |
-| Yatinuwara | Kandy | -0.72 | 20.2 |
-| Kandy Four Gravets & Gangawata Korale | Kandy | -1.80 | 19.7 |
-| Ja-Ela | Gampaha | -0.95 | 19.6 |
-| Maharagama | Colombo | -0.95 | 18.6 |
-| Boralesgamuwa | Colombo | -0.95 | 18.6 |
-| Kolonnawa | Colombo | -0.92 | 16.3 |
+| Kundasale | Kandy | -1.32 | 34.0 |
+| Udunuwara | Kandy | -2.23 | 21.2 |
+| Pitakotte | Colombo | -0.35 | 21.1 |
+| Menikhinna | Kandy | -1.52 | 20.8 |
+| Pathadumbara | Kandy | -1.08 | 20.6 |
+| Yatinuwara | Kandy | -1.46 | 20.2 |
+| Kandy Four Gravets & Gangawata Korale | Kandy | -3.10 | 19.7 |
+| Ja-Ela | Gampaha | -0.30 | 19.6 |
+| Maharagama | Colombo | -0.35 | 18.6 |
+| Boralesgamuwa | Colombo | -0.35 | 18.6 |
 
 ---
 
@@ -112,7 +112,7 @@ False positive rate (FPR) and false negative rate (FNR) for classifying regions 
 
 ![FPR and FNR vs Threshold](images/fpr_fnr_curve.png)
 
-ROC curve with AUC = 0.2496.
+ROC curve with AUC = 0.2512.
 
 ![ROC Curve](images/roc_curve.png)
 
@@ -122,11 +122,11 @@ ROC curve with AUC = 0.2496.
 
 Dengue weather-risk scores projected 2 and 4 weeks ahead, using the same lagged meteorological predictors applied to already-recorded historical weather.  All three maps (current + forecasts) share an identical colour scale so regional risk levels are directly comparable.
 
-### 2-Week Forecast (21 December 2026)
+### 2-Week Forecast (28 December 2026)
 
 ![2-Week Forecast Risk Map](images/forecast_map_2w.png)
 
-### 4-Week Forecast (4 January 2027)
+### 4-Week Forecast (11 January 2027)
 
 ![4-Week Forecast Risk Map](images/forecast_map_4w.png)
 

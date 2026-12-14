@@ -1,16 +1,7 @@
 {
   "region_id": "LK-21-Panvila",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 37.2,
-      "max_temp": 29.1143,
-      "min_temp": 19.4571,
-      "R_lag10": 1.9,
-      "MT_lag16": 24.0,
-      "mT_lag13": 19.0286
-    },
     {
       "week": "2026-04-06",
       "rainfall": 17.2,
@@ -334,6 +325,15 @@
       "R_lag10": 108.9,
       "MT_lag16": 24.6,
       "mT_lag13": 19.9
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 29.8,
+      "max_temp": 28.3,
+      "min_temp": 20.0,
+      "R_lag10": 132.4,
+      "MT_lag16": 24.2857,
+      "mT_lag13": 20.3429
     }
   ]
 }

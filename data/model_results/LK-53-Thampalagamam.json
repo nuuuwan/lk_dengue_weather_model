@@ -1,16 +1,7 @@
 {
   "region_id": "LK-53-Thampalagamam",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 59.0,
-      "max_temp": 33.0857,
-      "min_temp": 23.3571,
-      "R_lag10": 17.5,
-      "MT_lag16": 27.6,
-      "mT_lag13": 22.9143
-    },
     {
       "week": "2026-04-06",
       "rainfall": 14.5,
@@ -334,6 +325,15 @@
       "R_lag10": 20.8,
       "MT_lag16": 35.3,
       "mT_lag13": 25.2571
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 6.3,
+      "max_temp": 29.0,
+      "min_temp": 24.2,
+      "R_lag10": 39.8,
+      "MT_lag16": 35.3286,
+      "mT_lag13": 25.0714
     }
   ]
 }

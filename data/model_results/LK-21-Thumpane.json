@@ -1,16 +1,7 @@
 {
   "region_id": "LK-21-Thumpane",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 36.9,
-      "max_temp": 34.2571,
-      "min_temp": 21.9571,
-      "R_lag10": 0.6,
-      "MT_lag16": 28.7,
-      "mT_lag13": 21.1429
-    },
     {
       "week": "2026-04-06",
       "rainfall": 19.1,
@@ -333,6 +324,15 @@
       "min_temp": 22.6429,
       "R_lag10": 74.1,
       "MT_lag16": 29.0,
+      "mT_lag13": 22.9857
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 15.3,
+      "max_temp": 29.9,
+      "min_temp": 22.8,
+      "R_lag10": 113.9,
+      "MT_lag16": 28.4286,
       "mT_lag13": 22.9857
     }
   ]

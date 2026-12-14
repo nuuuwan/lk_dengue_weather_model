@@ -1,16 +1,7 @@
 {
   "region_id": "LK-41-Chavakachcheri",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 6.4,
-      "max_temp": 33.5714,
-      "min_temp": 25.1143,
-      "R_lag10": 9.0,
-      "MT_lag16": 27.9,
-      "mT_lag13": 23.9714
-    },
     {
       "week": "2026-04-06",
       "rainfall": 3.3,
@@ -334,6 +325,15 @@
       "R_lag10": 8.3,
       "MT_lag16": 31.8,
       "mT_lag13": 28.0429
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 4.8,
+      "max_temp": 29.9,
+      "min_temp": 24.4,
+      "R_lag10": 15.4,
+      "MT_lag16": 31.5571,
+      "mT_lag13": 27.5571
     }
   ]
 }

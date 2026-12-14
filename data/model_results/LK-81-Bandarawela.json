@@ -1,16 +1,7 @@
 {
   "region_id": "LK-81-Bandarawela",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 23.1,
-      "max_temp": 26.0,
-      "min_temp": 15.2143,
-      "R_lag10": 4.5,
-      "MT_lag16": 21.9,
-      "mT_lag13": 15.9714
-    },
     {
       "week": "2026-04-06",
       "rainfall": 15.5,
@@ -334,6 +325,15 @@
       "R_lag10": 69.6,
       "MT_lag16": 28.0429,
       "mT_lag13": 16.3286
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 34.5,
+      "max_temp": 24.0,
+      "min_temp": 16.3,
+      "R_lag10": 98.3,
+      "MT_lag16": 27.8429,
+      "mT_lag13": 17.7857
     }
   ]
 }

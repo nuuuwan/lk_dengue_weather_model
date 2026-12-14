@@ -1,16 +1,7 @@
 {
   "region_id": "LK-41-Point-Pedro",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 3.6,
-      "max_temp": 33.6,
-      "min_temp": 25.0857,
-      "R_lag10": 12.6,
-      "MT_lag16": 27.5,
-      "mT_lag13": 24.3714
-    },
     {
       "week": "2026-04-06",
       "rainfall": 2.3,
@@ -334,6 +325,15 @@
       "R_lag10": 17.9,
       "MT_lag16": 34.0857,
       "mT_lag13": 27.9143
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 3.9,
+      "max_temp": 29.3,
+      "min_temp": 25.0,
+      "R_lag10": 13.2,
+      "MT_lag16": 33.5,
+      "mT_lag13": 27.4429
     }
   ]
 }

@@ -1,16 +1,7 @@
 {
   "region_id": "LK-91-Kiriella",
-  "generated_date": "2026-12-13",
+  "generated_date": "2026-12-14",
   "weekly_features": [
-    {
-      "week": "2026-03-30",
-      "rainfall": 23.7,
-      "max_temp": 34.1143,
-      "min_temp": 22.8714,
-      "R_lag10": 2.0,
-      "MT_lag16": 30.2,
-      "mT_lag13": 22.2286
-    },
     {
       "week": "2026-04-06",
       "rainfall": 71.3,
@@ -334,6 +325,15 @@
       "R_lag10": 56.9,
       "MT_lag16": 29.3714,
       "mT_lag13": 23.5571
+    },
+    {
+      "week": "2026-12-14",
+      "rainfall": 24.8,
+      "max_temp": 30.9,
+      "min_temp": 24.0,
+      "R_lag10": 147.1,
+      "MT_lag16": 29.5429,
+      "mT_lag13": 23.4714
     }
   ]
 }
