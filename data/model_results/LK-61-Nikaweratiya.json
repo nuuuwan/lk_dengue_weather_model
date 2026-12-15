@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Nikaweratiya",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.9143,
       "min_temp": 25.0714,
       "R_lag10": 6.6,
-      "MT_lag16": 28.1429,
+      "MT_lag16": 28.1833,
       "mT_lag13": 21.8714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 14.4,
-      "max_temp": 30.2,
-      "min_temp": 24.1,
+      "rainfall": 16.6,
+      "max_temp": 30.55,
+      "min_temp": 24.2,
       "R_lag10": 94.7,
       "MT_lag16": 31.8714,
       "mT_lag13": 24.6857

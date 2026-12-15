@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Ottamavadi",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.4571,
       "min_temp": 25.5286,
       "R_lag10": 65.3,
-      "MT_lag16": 27.8,
+      "MT_lag16": 27.7833,
       "mT_lag13": 23.6714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 2.9,
-      "max_temp": 28.8,
-      "min_temp": 25.9,
+      "rainfall": 4.4,
+      "max_temp": 29.0,
+      "min_temp": 25.3,
       "R_lag10": 19.0,
       "MT_lag16": 36.2857,
       "mT_lag13": 26.2857

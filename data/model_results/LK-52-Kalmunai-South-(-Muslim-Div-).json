@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Kalmunai-South-(-Muslim-Div-)",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.5429,
       "min_temp": 25.5857,
       "R_lag10": 55.3,
-      "MT_lag16": 27.4143,
+      "MT_lag16": 27.3833,
       "mT_lag13": 23.2714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 3.5,
-      "max_temp": 28.7,
-      "min_temp": 25.4,
+      "rainfall": 7.7,
+      "max_temp": 28.95,
+      "min_temp": 24.8,
       "R_lag10": 15.0,
       "MT_lag16": 33.9429,
       "mT_lag13": 25.6286

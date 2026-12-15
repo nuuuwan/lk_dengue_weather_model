@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Padukka",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.3429,
       "min_temp": 23.5429,
       "R_lag10": 18.7,
-      "MT_lag16": 29.2286,
+      "MT_lag16": 29.2167,
       "mT_lag13": 22.3
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 29.0,
-      "max_temp": 31.2,
-      "min_temp": 23.6,
+      "rainfall": 36.7,
+      "max_temp": 31.1,
+      "min_temp": 23.55,
       "R_lag10": 93.6,
       "MT_lag16": 28.9714,
       "mT_lag13": 23.4143

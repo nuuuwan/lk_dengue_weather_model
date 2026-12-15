@@ -1,6 +1,6 @@
 {
   "region_id": "LK-91-Nivithigala",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.1714,
       "min_temp": 22.8143,
       "R_lag10": 5.6,
-      "MT_lag16": 29.3,
+      "MT_lag16": 29.2,
       "mT_lag13": 20.6143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 41.8,
-      "max_temp": 31.2,
-      "min_temp": 22.9,
+      "rainfall": 45.8,
+      "max_temp": 31.1,
+      "min_temp": 22.85,
       "R_lag10": 88.0,
       "MT_lag16": 28.3571,
       "mT_lag13": 22.8143

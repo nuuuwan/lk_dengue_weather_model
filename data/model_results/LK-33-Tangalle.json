@@ -1,6 +1,6 @@
 {
   "region_id": "LK-33-Tangalle",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.2429,
       "min_temp": 25.1143,
       "R_lag10": 44.9,
-      "MT_lag16": 28.5714,
+      "MT_lag16": 28.4167,
       "mT_lag13": 22.2143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 5.5,
-      "max_temp": 29.1,
-      "min_temp": 24.1,
+      "rainfall": 14.4,
+      "max_temp": 29.2,
+      "min_temp": 24.25,
       "R_lag10": 51.5,
       "MT_lag16": 30.9,
       "mT_lag13": 24.1

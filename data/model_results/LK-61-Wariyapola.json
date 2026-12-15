@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Wariyapola",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.9,
       "min_temp": 24.8429,
       "R_lag10": 22.5,
-      "MT_lag16": 28.2429,
+      "MT_lag16": 28.3,
       "mT_lag13": 21.8143
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.2,
-      "max_temp": 30.5,
+      "rainfall": 11.3,
+      "max_temp": 30.6,
       "min_temp": 24.0,
       "R_lag10": 73.0,
       "MT_lag16": 31.9857,

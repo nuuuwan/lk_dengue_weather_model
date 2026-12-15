@@ -1,6 +1,6 @@
 {
   "region_id": "LK-12-Minuwangoda",
-  "generated_date": "2026-12-14",
+  "generated_date": "2026-12-15",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.5286,
       "min_temp": 24.5857,
       "R_lag10": 13.0,
-      "MT_lag16": 29.7143,
+      "MT_lag16": 29.7667,
       "mT_lag13": 22.6
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 7.0,
-      "max_temp": 31.8,
-      "min_temp": 23.8,
+      "rainfall": 17.9,
+      "max_temp": 31.45,
+      "min_temp": 23.6,
       "R_lag10": 94.4,
       "MT_lag16": 29.7857,
       "mT_lag13": 24.0571
