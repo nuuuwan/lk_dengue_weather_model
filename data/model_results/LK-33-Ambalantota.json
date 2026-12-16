@@ -1,6 +1,6 @@
 {
   "region_id": "LK-33-Ambalantota",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.5143,
       "min_temp": 25.4143,
       "R_lag10": 20.0,
-      "MT_lag16": 28.5833,
+      "MT_lag16": 28.28,
       "mT_lag13": 22.5286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 16.5,
-      "max_temp": 29.5,
-      "min_temp": 24.5,
+      "rainfall": 16.6,
+      "max_temp": 30.1667,
+      "min_temp": 24.6,
       "R_lag10": 54.4,
       "MT_lag16": 32.0286,
       "mT_lag13": 24.6

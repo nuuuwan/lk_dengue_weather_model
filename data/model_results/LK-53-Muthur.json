@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Muthur",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.4571,
       "min_temp": 24.9857,
       "R_lag10": 42.8,
-      "MT_lag16": 27.55,
+      "MT_lag16": 27.48,
       "mT_lag13": 23.3143
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 7.4,
-      "max_temp": 29.25,
-      "min_temp": 25.05,
+      "max_temp": 29.2333,
+      "min_temp": 25.2667,
       "R_lag10": 26.9,
       "MT_lag16": 35.5143,
       "mT_lag13": 25.6429

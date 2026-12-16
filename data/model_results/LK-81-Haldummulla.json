@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Haldummulla",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 30.0,
       "min_temp": 20.1429,
       "R_lag10": 49.1,
-      "MT_lag16": 26.9,
+      "MT_lag16": 26.76,
       "mT_lag13": 19.6286
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 18.2,
-      "max_temp": 28.0,
-      "min_temp": 20.65,
+      "max_temp": 28.6,
+      "min_temp": 20.3667,
       "R_lag10": 136.8,
       "MT_lag16": 31.0143,
       "mT_lag13": 21.4

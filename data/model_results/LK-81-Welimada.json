@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Welimada",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 26.2286,
       "min_temp": 16.3429,
       "R_lag10": 49.2,
-      "MT_lag16": 21.4167,
+      "MT_lag16": 21.14,
       "mT_lag13": 15.2857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 39.5,
-      "max_temp": 23.4,
-      "min_temp": 16.2,
+      "max_temp": 23.6,
+      "min_temp": 15.8,
       "R_lag10": 103.7,
       "MT_lag16": 26.8143,
       "mT_lag13": 17.5429

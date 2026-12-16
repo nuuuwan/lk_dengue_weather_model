@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Ukuwela",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.0286,
       "min_temp": 22.2429,
       "R_lag10": 33.1,
-      "MT_lag16": 27.7,
+      "MT_lag16": 27.26,
       "mT_lag13": 20.3857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 40.4,
-      "max_temp": 29.45,
-      "min_temp": 21.9,
+      "max_temp": 29.7,
+      "min_temp": 21.5667,
       "R_lag10": 143.6,
       "MT_lag16": 27.1571,
       "mT_lag13": 22.3286

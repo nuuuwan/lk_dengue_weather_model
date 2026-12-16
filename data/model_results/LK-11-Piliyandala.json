@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Piliyandala",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.8,
       "min_temp": 25.4286,
       "R_lag10": 34.6,
-      "MT_lag16": 29.8,
+      "MT_lag16": 29.84,
       "mT_lag13": 23.2429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 13.9,
-      "max_temp": 30.05,
-      "min_temp": 24.35,
+      "rainfall": 14.5,
+      "max_temp": 30.4,
+      "min_temp": 24.2667,
       "R_lag10": 56.2,
       "MT_lag16": 29.1571,
       "mT_lag13": 25.0429

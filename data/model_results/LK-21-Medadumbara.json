@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Medadumbara",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 29.7857,
       "min_temp": 20.5714,
       "R_lag10": 37.9,
-      "MT_lag16": 24.2,
+      "MT_lag16": 23.86,
       "mT_lag13": 18.9286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 6.0,
-      "max_temp": 26.85,
-      "min_temp": 20.45,
+      "rainfall": 6.7,
+      "max_temp": 26.7333,
+      "min_temp": 20.4,
       "R_lag10": 82.8,
       "MT_lag16": 27.6143,
       "mT_lag13": 20.9143

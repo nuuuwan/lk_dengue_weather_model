@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Ambanganga-Korale",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 30.7143,
       "min_temp": 21.4571,
       "R_lag10": 28.1,
-      "MT_lag16": 24.15,
+      "MT_lag16": 23.6,
       "mT_lag13": 19.1857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 11.9,
-      "max_temp": 27.15,
-      "min_temp": 20.85,
+      "max_temp": 27.1667,
+      "min_temp": 20.8,
       "R_lag10": 75.3,
       "MT_lag16": 27.5,
       "mT_lag13": 21.7143

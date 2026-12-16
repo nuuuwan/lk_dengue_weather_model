@@ -1,6 +1,6 @@
 {
   "region_id": "LK-13-Panadura",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.3857,
       "min_temp": 25.4429,
       "R_lag10": 21.5,
-      "MT_lag16": 29.3667,
+      "MT_lag16": 29.4,
       "mT_lag13": 23.3
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.9,
-      "max_temp": 29.95,
-      "min_temp": 24.2,
+      "rainfall": 12.1,
+      "max_temp": 30.2667,
+      "min_temp": 24.1,
       "R_lag10": 55.9,
       "MT_lag16": 29.2429,
       "mT_lag13": 25.0714

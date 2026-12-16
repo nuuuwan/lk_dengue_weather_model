@@ -1,6 +1,6 @@
 {
   "region_id": "LK-13-Bandaragama",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.8571,
       "min_temp": 24.3714,
       "R_lag10": 21.5,
-      "MT_lag16": 29.7167,
+      "MT_lag16": 29.62,
       "mT_lag13": 22.8286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 24.0,
-      "max_temp": 30.95,
-      "min_temp": 23.6,
+      "rainfall": 24.5,
+      "max_temp": 31.0,
+      "min_temp": 23.4667,
       "R_lag10": 78.6,
       "MT_lag16": 29.6857,
       "mT_lag13": 24.3571

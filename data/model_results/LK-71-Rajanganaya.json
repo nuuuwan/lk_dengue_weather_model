@@ -1,6 +1,6 @@
 {
   "region_id": "LK-71-Rajanganaya",
-  "generated_date": "2026-12-15",
+  "generated_date": "2026-12-16",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 34.6714,
       "min_temp": 25.2286,
       "R_lag10": 20.2,
-      "MT_lag16": 27.7667,
+      "MT_lag16": 27.54,
       "mT_lag13": 21.9857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 17.2,
-      "max_temp": 30.45,
-      "min_temp": 24.25,
+      "max_temp": 30.5,
+      "min_temp": 24.1,
       "R_lag10": 86.3,
       "MT_lag16": 33.2286,
       "mT_lag13": 25.2286
