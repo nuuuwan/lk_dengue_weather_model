@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Polgahawela",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 34.9857,
       "min_temp": 24.1571,
       "R_lag10": 12.6,
-      "MT_lag16": 29.26,
+      "MT_lag16": 29.125,
       "mT_lag13": 22.2857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 16.0,
-      "max_temp": 31.5333,
-      "min_temp": 23.3667,
+      "max_temp": 31.1,
+      "min_temp": 23.325,
       "R_lag10": 108.2,
       "MT_lag16": 29.5143,
       "mT_lag13": 23.5714

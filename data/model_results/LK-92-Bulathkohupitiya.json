@@ -1,6 +1,6 @@
 {
   "region_id": "LK-92-Bulathkohupitiya",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.3,
       "min_temp": 23.4429,
       "R_lag10": 25.1,
-      "MT_lag16": 30.08,
+      "MT_lag16": 30.225,
       "mT_lag13": 22.2143
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 33.9,
-      "max_temp": 32.3,
-      "min_temp": 23.1333,
+      "max_temp": 31.825,
+      "min_temp": 22.925,
       "R_lag10": 135.0,
       "MT_lag16": 28.5286,
       "mT_lag13": 23.7286

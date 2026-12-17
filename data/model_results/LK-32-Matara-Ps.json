@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Matara-Ps",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.9429,
       "min_temp": 24.9143,
       "R_lag10": 21.4,
-      "MT_lag16": 28.42,
+      "MT_lag16": 28.275,
       "mT_lag13": 22.1571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 19.1,
-      "max_temp": 29.8,
-      "min_temp": 23.7333,
+      "rainfall": 19.2,
+      "max_temp": 29.65,
+      "min_temp": 23.875,
       "R_lag10": 62.6,
       "MT_lag16": 28.9429,
       "mT_lag13": 24.1429

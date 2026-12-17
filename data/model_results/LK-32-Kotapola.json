@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Kotapola",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 29.3286,
       "min_temp": 21.6714,
       "R_lag10": 53.3,
-      "MT_lag16": 26.72,
+      "MT_lag16": 26.575,
       "mT_lag13": 19.6857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 54.4,
-      "max_temp": 27.9333,
-      "min_temp": 21.1333,
+      "rainfall": 62.7,
+      "max_temp": 27.675,
+      "min_temp": 21.35,
       "R_lag10": 141.7,
       "MT_lag16": 24.9286,
       "mT_lag13": 21.3571

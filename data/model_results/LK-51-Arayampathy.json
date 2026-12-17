@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Arayampathy",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.9286,
       "min_temp": 25.9286,
       "R_lag10": 71.1,
-      "MT_lag16": 27.36,
+      "MT_lag16": 27.675,
       "mT_lag13": 23.7571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 7.8,
-      "max_temp": 28.7,
-      "min_temp": 25.6333,
+      "rainfall": 10.0,
+      "max_temp": 28.575,
+      "min_temp": 25.675,
       "R_lag10": 25.8,
       "MT_lag16": 33.4571,
       "mT_lag13": 26.3

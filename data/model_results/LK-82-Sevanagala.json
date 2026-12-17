@@ -1,6 +1,6 @@
 {
   "region_id": "LK-82-Sevanagala",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.7571,
       "min_temp": 24.6143,
       "R_lag10": 19.3,
-      "MT_lag16": 28.3,
+      "MT_lag16": 28.25,
       "mT_lag13": 22.2
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 23.1,
-      "max_temp": 30.4333,
-      "min_temp": 24.2333,
+      "rainfall": 27.4,
+      "max_temp": 29.85,
+      "min_temp": 24.1,
       "R_lag10": 98.9,
       "MT_lag16": 33.5,
       "mT_lag13": 24.7286

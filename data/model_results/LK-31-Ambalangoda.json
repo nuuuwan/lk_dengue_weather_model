@@ -1,6 +1,6 @@
 {
   "region_id": "LK-31-Ambalangoda",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 30.8857,
       "min_temp": 25.9286,
       "R_lag10": 32.8,
-      "MT_lag16": 28.6,
+      "MT_lag16": 28.525,
       "mT_lag13": 23.0
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 31.8,
-      "max_temp": 29.8333,
-      "min_temp": 24.2,
+      "rainfall": 32.4,
+      "max_temp": 29.95,
+      "min_temp": 24.15,
       "R_lag10": 80.9,
       "MT_lag16": 29.0143,
       "mT_lag13": 25.1

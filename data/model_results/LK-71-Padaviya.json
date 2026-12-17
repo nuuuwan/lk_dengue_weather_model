@@ -1,6 +1,6 @@
 {
   "region_id": "LK-71-Padaviya",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 34.2429,
       "min_temp": 25.2714,
       "R_lag10": 18.5,
-      "MT_lag16": 27.22,
+      "MT_lag16": 27.375,
       "mT_lag13": 22.4
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.2,
-      "max_temp": 29.4,
-      "min_temp": 24.1,
+      "rainfall": 11.4,
+      "max_temp": 29.15,
+      "min_temp": 24.125,
       "R_lag10": 39.4,
       "MT_lag16": 34.6429,
       "mT_lag13": 25.7714

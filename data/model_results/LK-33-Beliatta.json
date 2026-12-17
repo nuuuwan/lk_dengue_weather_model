@@ -1,6 +1,6 @@
 {
   "region_id": "LK-33-Beliatta",
-  "generated_date": "2026-12-16",
+  "generated_date": "2026-12-17",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.0143,
       "min_temp": 24.5714,
       "R_lag10": 37.4,
-      "MT_lag16": 28.82,
+      "MT_lag16": 28.675,
       "mT_lag13": 21.4857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 22.7,
-      "max_temp": 31.1333,
-      "min_temp": 23.2333,
+      "rainfall": 23.0,
+      "max_temp": 30.55,
+      "min_temp": 23.375,
       "R_lag10": 71.6,
       "MT_lag16": 29.6714,
       "mT_lag13": 23.3571
