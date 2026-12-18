@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Seruvila",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.4571,
       "min_temp": 24.5571,
       "R_lag10": 42.7,
-      "MT_lag16": 27.575,
+      "MT_lag16": 27.7333,
       "mT_lag13": 22.8571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 9.8,
-      "max_temp": 29.25,
-      "min_temp": 24.875,
+      "rainfall": 12.7,
+      "max_temp": 29.0,
+      "min_temp": 24.92,
       "R_lag10": 35.6,
       "MT_lag16": 35.6857,
       "mT_lag13": 25.4286

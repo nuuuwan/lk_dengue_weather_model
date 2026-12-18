@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Alayadivembu",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.4857,
       "min_temp": 24.5714,
       "R_lag10": 48.0,
-      "MT_lag16": 27.1,
+      "MT_lag16": 27.1667,
       "mT_lag13": 22.4857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 27.2,
-      "max_temp": 28.925,
-      "min_temp": 24.075,
+      "rainfall": 34.2,
+      "max_temp": 28.84,
+      "min_temp": 24.14,
       "R_lag10": 47.0,
       "MT_lag16": 35.6,
       "mT_lag13": 25.4143

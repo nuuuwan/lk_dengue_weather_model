@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Sammanthurai",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.8286,
       "min_temp": 24.3714,
       "R_lag10": 46.2,
-      "MT_lag16": 27.65,
+      "MT_lag16": 27.5333,
       "mT_lag13": 22.3429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 21.2,
-      "max_temp": 29.125,
-      "min_temp": 24.225,
+      "rainfall": 30.3,
+      "max_temp": 29.04,
+      "min_temp": 24.26,
       "R_lag10": 46.8,
       "MT_lag16": 36.7714,
       "mT_lag13": 25.2143

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Pathahewaheta",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.7429,
       "min_temp": 21.1286,
       "R_lag10": 33.9,
-      "MT_lag16": 25.95,
+      "MT_lag16": 26.2,
       "mT_lag13": 20.1714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 4.9,
-      "max_temp": 28.6,
-      "min_temp": 21.25,
+      "rainfall": 8.4,
+      "max_temp": 28.38,
+      "min_temp": 21.34,
       "R_lag10": 77.3,
       "MT_lag16": 28.4571,
       "mT_lag13": 21.8571

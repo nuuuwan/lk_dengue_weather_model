@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Udapalatha",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 29.2714,
       "min_temp": 18.9429,
       "R_lag10": 26.1,
-      "MT_lag16": 25.525,
+      "MT_lag16": 25.7667,
       "mT_lag13": 18.5571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 35.8,
-      "max_temp": 27.575,
-      "min_temp": 19.025,
+      "rainfall": 38.2,
+      "max_temp": 27.48,
+      "min_temp": 18.96,
       "R_lag10": 72.6,
       "MT_lag16": 25.0,
       "mT_lag13": 20.3

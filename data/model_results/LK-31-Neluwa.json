@@ -1,6 +1,6 @@
 {
   "region_id": "LK-31-Neluwa",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.0857,
       "min_temp": 24.3143,
       "R_lag10": 33.4,
-      "MT_lag16": 29.575,
+      "MT_lag16": 29.9667,
       "mT_lag13": 21.8286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 35.1,
-      "max_temp": 30.325,
-      "min_temp": 24.175,
+      "rainfall": 39.3,
+      "max_temp": 30.36,
+      "min_temp": 24.14,
       "R_lag10": 133.0,
       "MT_lag16": 28.7571,
       "mT_lag13": 23.8714

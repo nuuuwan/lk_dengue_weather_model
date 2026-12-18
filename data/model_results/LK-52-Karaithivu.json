@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Karaithivu",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.2429,
       "min_temp": 25.1429,
       "R_lag10": 56.9,
-      "MT_lag16": 27.375,
+      "MT_lag16": 27.3333,
       "mT_lag13": 22.9857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.2,
-      "max_temp": 28.65,
-      "min_temp": 24.85,
+      "rainfall": 19.4,
+      "max_temp": 28.62,
+      "min_temp": 24.88,
       "R_lag10": 24.8,
       "MT_lag16": 34.8143,
       "mT_lag13": 25.5571

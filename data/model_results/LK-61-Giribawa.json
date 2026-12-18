@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Giribawa",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 34.3714,
       "min_temp": 25.3429,
       "R_lag10": 13.5,
-      "MT_lag16": 27.85,
+      "MT_lag16": 28.1667,
       "mT_lag13": 22.0143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 12.8,
-      "max_temp": 30.2,
-      "min_temp": 23.95,
+      "rainfall": 15.9,
+      "max_temp": 29.96,
+      "min_temp": 23.88,
       "R_lag10": 78.4,
       "MT_lag16": 33.2286,
       "mT_lag13": 25.3

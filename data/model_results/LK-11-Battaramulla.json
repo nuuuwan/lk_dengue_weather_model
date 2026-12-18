@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Battaramulla",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.5286,
       "min_temp": 25.8,
       "R_lag10": 18.5,
-      "MT_lag16": 29.65,
+      "MT_lag16": 29.8667,
       "mT_lag13": 23.1571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.9,
-      "max_temp": 30.125,
-      "min_temp": 24.25,
+      "rainfall": 17.0,
+      "max_temp": 30.14,
+      "min_temp": 24.14,
       "R_lag10": 55.9,
       "MT_lag16": 29.1143,
       "mT_lag13": 24.7571

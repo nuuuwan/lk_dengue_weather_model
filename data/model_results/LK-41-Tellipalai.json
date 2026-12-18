@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Tellipalai",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.7571,
       "min_temp": 26.6714,
       "R_lag10": 11.1,
-      "MT_lag16": 27.5,
+      "MT_lag16": 27.5333,
       "mT_lag13": 23.8857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 5.8,
-      "max_temp": 28.65,
-      "min_temp": 25.45,
+      "rainfall": 6.7,
+      "max_temp": 28.52,
+      "min_temp": 25.56,
       "R_lag10": 24.8,
       "MT_lag16": 33.4571,
       "mT_lag13": 27.5429

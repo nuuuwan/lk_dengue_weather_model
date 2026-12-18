@@ -1,6 +1,6 @@
 {
   "region_id": "LK-91-Kalawana",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 28.6714,
       "min_temp": 20.9429,
       "R_lag10": 61.5,
-      "MT_lag16": 26.2,
+      "MT_lag16": 26.5,
       "mT_lag13": 19.0143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 61.8,
-      "max_temp": 27.925,
-      "min_temp": 20.8,
+      "rainfall": 67.4,
+      "max_temp": 27.74,
+      "min_temp": 20.76,
       "R_lag10": 127.2,
       "MT_lag16": 24.2143,
       "mT_lag13": 20.8143

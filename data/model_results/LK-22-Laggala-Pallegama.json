@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Laggala-Pallegama",
-  "generated_date": "2026-12-17",
+  "generated_date": "2026-12-18",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.0714,
       "min_temp": 21.7857,
       "R_lag10": 45.4,
-      "MT_lag16": 23.6,
+      "MT_lag16": 23.6667,
       "mT_lag13": 20.1
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 17.5,
-      "max_temp": 26.8,
-      "min_temp": 21.475,
+      "rainfall": 26.8,
+      "max_temp": 26.68,
+      "min_temp": 21.74,
       "R_lag10": 88.3,
       "MT_lag16": 31.0714,
       "mT_lag13": 23.3429
