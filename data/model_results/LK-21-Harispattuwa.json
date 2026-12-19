@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Harispattuwa",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.6857,
       "min_temp": 21.0143,
       "R_lag10": 31.7,
-      "MT_lag16": 27.1333,
+      "MT_lag16": 26.9,
       "mT_lag13": 19.8
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 27.3,
-      "max_temp": 28.86,
-      "min_temp": 20.66,
+      "rainfall": 28.5,
+      "max_temp": 28.5833,
+      "min_temp": 20.7833,
       "R_lag10": 112.1,
       "MT_lag16": 26.9286,
       "mT_lag13": 21.8429

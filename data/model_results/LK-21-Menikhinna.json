@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Menikhinna",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.9143,
       "min_temp": 21.3,
       "R_lag10": 33.9,
-      "MT_lag16": 26.3667,
+      "MT_lag16": 26.2,
       "mT_lag13": 20.3429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 8.4,
-      "max_temp": 28.52,
-      "min_temp": 21.5,
+      "rainfall": 11.7,
+      "max_temp": 28.2,
+      "min_temp": 21.6167,
       "R_lag10": 77.3,
       "MT_lag16": 28.6,
       "mT_lag13": 21.9714

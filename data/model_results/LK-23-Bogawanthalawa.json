@@ -1,6 +1,6 @@
 {
   "region_id": "LK-23-Bogawanthalawa",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 23.7143,
       "min_temp": 14.8857,
       "R_lag10": 43.2,
-      "MT_lag16": 21.1,
+      "MT_lag16": 20.7,
       "mT_lag13": 14.0
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 63.7,
-      "max_temp": 23.4,
-      "min_temp": 15.28,
+      "rainfall": 66.7,
+      "max_temp": 23.3667,
+      "min_temp": 15.6167,
       "R_lag10": 154.5,
       "MT_lag16": 21.3857,
       "mT_lag13": 16.8286

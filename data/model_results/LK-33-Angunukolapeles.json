@@ -1,6 +1,6 @@
 {
   "region_id": "LK-33-Angunukolapeles",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 34.2571,
       "min_temp": 24.5286,
       "R_lag10": 37.3,
-      "MT_lag16": 29.0667,
+      "MT_lag16": 28.85,
       "mT_lag13": 21.9571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 31.7,
+      "rainfall": 35.2,
       "max_temp": 30.4,
-      "min_temp": 23.74,
+      "min_temp": 23.7667,
       "R_lag10": 69.6,
       "MT_lag16": 31.9857,
       "mT_lag13": 24.2286

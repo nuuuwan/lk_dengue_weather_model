@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Poojapitiya",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 31.1714,
       "min_temp": 21.3429,
       "R_lag10": 33.1,
-      "MT_lag16": 26.6,
+      "MT_lag16": 26.45,
       "mT_lag13": 19.5143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 42.9,
-      "max_temp": 28.24,
-      "min_temp": 20.28,
+      "rainfall": 45.7,
+      "max_temp": 27.9,
+      "min_temp": 20.4333,
       "R_lag10": 143.6,
       "MT_lag16": 26.3286,
       "mT_lag13": 21.4714

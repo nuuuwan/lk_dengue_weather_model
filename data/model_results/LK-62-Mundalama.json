@@ -1,6 +1,6 @@
 {
   "region_id": "LK-62-Mundalama",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.1571,
       "min_temp": 26.4,
       "R_lag10": 6.6,
-      "MT_lag16": 29.1667,
+      "MT_lag16": 28.8,
       "mT_lag13": 23.0571
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 46.2,
-      "max_temp": 30.68,
-      "min_temp": 24.34,
+      "max_temp": 30.6333,
+      "min_temp": 24.3,
       "R_lag10": 85.7,
       "MT_lag16": 30.3714,
       "mT_lag13": 25.7286

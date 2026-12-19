@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Matara-Mc",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.3,
       "min_temp": 25.2857,
       "R_lag10": 21.4,
-      "MT_lag16": 28.6667,
+      "MT_lag16": 28.4,
       "mT_lag13": 22.5286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 25.6,
-      "max_temp": 30.06,
-      "min_temp": 24.12,
+      "rainfall": 43.0,
+      "max_temp": 29.9167,
+      "min_temp": 24.1167,
       "R_lag10": 62.6,
       "MT_lag16": 29.2857,
       "mT_lag13": 24.4857

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Kinniya",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.9143,
       "min_temp": 25.1286,
       "R_lag10": 24.2,
-      "MT_lag16": 27.6333,
+      "MT_lag16": 27.45,
       "mT_lag13": 22.9571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 11.1,
-      "max_temp": 29.08,
-      "min_temp": 25.16,
+      "rainfall": 13.7,
+      "max_temp": 28.9167,
+      "min_temp": 25.2167,
       "R_lag10": 28.5,
       "MT_lag16": 35.6714,
       "mT_lag13": 25.7714

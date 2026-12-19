@@ -1,6 +1,6 @@
 {
   "region_id": "LK-91-Balangoda",
-  "generated_date": "2026-12-18",
+  "generated_date": "2026-12-19",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 29.1571,
       "min_temp": 20.3286,
       "R_lag10": 38.0,
-      "MT_lag16": 25.1333,
+      "MT_lag16": 25.05,
       "mT_lag13": 19.0857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 33.6,
-      "max_temp": 26.54,
-      "min_temp": 20.94,
+      "rainfall": 41.7,
+      "max_temp": 26.3667,
+      "min_temp": 21.0167,
       "R_lag10": 123.3,
       "MT_lag16": 27.8857,
       "mT_lag13": 21.6
