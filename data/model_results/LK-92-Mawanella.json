@@ -1,6 +1,6 @@
 {
   "region_id": "LK-92-Mawanella",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.3714,
       "min_temp": 22.8714,
       "R_lag10": 27.7,
-      "MT_lag16": 29.35,
+      "MT_lag16": 29.4,
       "mT_lag13": 21.7714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 23.6,
-      "max_temp": 30.5167,
-      "min_temp": 22.7,
+      "rainfall": 24.8,
+      "max_temp": 30.1714,
+      "min_temp": 22.6571,
       "R_lag10": 102.3,
       "MT_lag16": 28.7714,
       "mT_lag13": 23.4429

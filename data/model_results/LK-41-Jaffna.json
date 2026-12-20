@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Jaffna",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.3714,
       "min_temp": 27.0714,
       "R_lag10": 17.8,
-      "MT_lag16": 28.1,
+      "MT_lag16": 28.5,
       "mT_lag13": 23.4571
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-14",
       "rainfall": 9.8,
-      "max_temp": 29.4,
-      "min_temp": 24.8833,
+      "max_temp": 29.4143,
+      "min_temp": 24.8857,
       "R_lag10": 21.7,
       "MT_lag16": 30.3571,
       "mT_lag13": 27.5714

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Thirukkovil",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.2714,
       "min_temp": 24.4286,
       "R_lag10": 53.5,
-      "MT_lag16": 27.35,
+      "MT_lag16": 26.9,
       "mT_lag13": 22.6714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 42.1,
-      "max_temp": 28.8167,
-      "min_temp": 24.25,
+      "rainfall": 70.5,
+      "max_temp": 28.5571,
+      "min_temp": 24.1857,
       "R_lag10": 37.4,
       "MT_lag16": 34.7,
       "mT_lag13": 25.0

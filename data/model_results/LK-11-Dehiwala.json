@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Dehiwala",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 32.2857,
       "min_temp": 25.4857,
       "R_lag10": 31.0,
-      "MT_lag16": 29.75,
+      "MT_lag16": 30.0,
       "mT_lag13": 23.1143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 17.4,
-      "max_temp": 29.9833,
-      "min_temp": 24.1833,
+      "rainfall": 18.8,
+      "max_temp": 29.6857,
+      "min_temp": 24.1571,
       "R_lag10": 65.9,
       "MT_lag16": 29.0429,
       "mT_lag13": 24.7

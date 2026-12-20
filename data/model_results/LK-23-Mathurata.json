@@ -1,6 +1,6 @@
 {
   "region_id": "LK-23-Mathurata",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 27.2143,
       "min_temp": 18.2857,
       "R_lag10": 30.2,
-      "MT_lag16": 20.95,
+      "MT_lag16": 20.5,
       "mT_lag13": 16.8
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 40.8,
-      "max_temp": 22.9833,
-      "min_temp": 18.05,
+      "rainfall": 50.7,
+      "max_temp": 22.6,
+      "min_temp": 18.0,
       "R_lag10": 67.9,
       "MT_lag16": 27.0714,
       "mT_lag13": 18.9857

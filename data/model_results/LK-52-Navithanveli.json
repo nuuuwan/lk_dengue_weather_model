@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Navithanveli",
-  "generated_date": "2026-12-19",
+  "generated_date": "2026-12-20",
   "weekly_features": [
     {
       "week": "2026-04-06",
@@ -8,7 +8,7 @@
       "max_temp": 33.2286,
       "min_temp": 24.6,
       "R_lag10": 51.4,
-      "MT_lag16": 27.6,
+      "MT_lag16": 27.7,
       "mT_lag13": 22.5857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-14",
-      "rainfall": 34.5,
-      "max_temp": 28.85,
-      "min_temp": 24.5333,
+      "rainfall": 50.7,
+      "max_temp": 28.6571,
+      "min_temp": 24.4714,
       "R_lag10": 36.4,
       "MT_lag16": 35.5571,
       "mT_lag13": 25.2286
