@@ -1,16 +1,7 @@
 {
   "region_id": "LK-91-Kolonna",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 26.7,
-      "max_temp": 29.4857,
-      "min_temp": 20.9286,
-      "R_lag10": 29.7,
-      "MT_lag16": 24.8,
-      "mT_lag13": 18.9286
-    },
     {
       "week": "2026-04-13",
       "rainfall": 33.7,
@@ -334,6 +325,15 @@
       "R_lag10": 109.2,
       "MT_lag16": 25.6714,
       "mT_lag13": 21.0
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 3.2,
+      "max_temp": 25.7,
+      "min_temp": 20.4,
+      "R_lag10": 142.9,
+      "MT_lag16": 27.6571,
+      "mT_lag13": 20.9143
     }
   ]
 }

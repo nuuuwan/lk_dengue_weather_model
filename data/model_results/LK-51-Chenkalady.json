@@ -1,16 +1,7 @@
 {
   "region_id": "LK-51-Chenkalady",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 11.3,
-      "max_temp": 33.1714,
-      "min_temp": 24.7714,
-      "R_lag10": 83.3,
-      "MT_lag16": 27.7,
-      "mT_lag13": 22.4571
-    },
     {
       "week": "2026-04-13",
       "rainfall": 15.0,
@@ -334,6 +325,15 @@
       "R_lag10": 45.7,
       "MT_lag16": 36.2571,
       "mT_lag13": 25.8286
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 0.0,
+      "max_temp": 28.9,
+      "min_temp": 24.6,
+      "R_lag10": 107.4,
+      "MT_lag16": 35.6857,
+      "mT_lag13": 26.5143
     }
   ]
 }

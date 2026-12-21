@@ -1,16 +1,7 @@
 {
   "region_id": "LK-21-Doluwa",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 11.7,
-      "max_temp": 30.9429,
-      "min_temp": 19.8,
-      "R_lag10": 24.0,
-      "MT_lag16": 25.6,
-      "mT_lag13": 19.3571
-    },
     {
       "week": "2026-04-13",
       "rainfall": 10.3,
@@ -334,6 +325,15 @@
       "R_lag10": 65.1,
       "MT_lag16": 27.3857,
       "mT_lag13": 20.8
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.5,
+      "max_temp": 26.1,
+      "min_temp": 20.2,
+      "R_lag10": 126.3,
+      "MT_lag16": 30.0286,
+      "mT_lag13": 20.8714
     }
   ]
 }

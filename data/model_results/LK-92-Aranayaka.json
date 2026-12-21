@@ -1,16 +1,7 @@
 {
   "region_id": "LK-92-Aranayaka",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 27.0,
-      "max_temp": 32.7714,
-      "min_temp": 22.8571,
-      "R_lag10": 26.4,
-      "MT_lag16": 29.3,
-      "mT_lag13": 21.1429
-    },
     {
       "week": "2026-04-13",
       "rainfall": 30.8,
@@ -334,6 +325,15 @@
       "R_lag10": 105.2,
       "MT_lag16": 27.5714,
       "mT_lag13": 22.7143
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.1,
+      "max_temp": 28.8,
+      "min_temp": 22.4,
+      "R_lag10": 126.3,
+      "MT_lag16": 29.1286,
+      "mT_lag13": 22.3
     }
   ]
 }

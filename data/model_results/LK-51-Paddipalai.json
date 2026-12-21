@@ -1,16 +1,7 @@
 {
   "region_id": "LK-51-Paddipalai",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 8.7,
-      "max_temp": 32.8,
-      "min_temp": 24.8571,
-      "R_lag10": 58.0,
-      "MT_lag16": 27.8,
-      "mT_lag13": 22.7429
-    },
     {
       "week": "2026-04-13",
       "rainfall": 20.1,
@@ -334,6 +325,15 @@
       "R_lag10": 30.2,
       "MT_lag16": 35.7,
       "mT_lag13": 25.5714
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 0.4,
+      "max_temp": 28.9,
+      "min_temp": 25.2,
+      "R_lag10": 93.3,
+      "MT_lag16": 34.6571,
+      "mT_lag13": 25.7714
     }
   ]
 }

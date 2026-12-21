@@ -1,16 +1,7 @@
 {
   "region_id": "LK-91-Imbulpe",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 33.7,
-      "max_temp": 26.8,
-      "min_temp": 17.9571,
-      "R_lag10": 62.6,
-      "MT_lag16": 23.1,
-      "mT_lag13": 17.2429
-    },
     {
       "week": "2026-04-13",
       "rainfall": 51.1,
@@ -334,6 +325,15 @@
       "R_lag10": 176.9,
       "MT_lag16": 27.1571,
       "mT_lag13": 20.0857
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 12.2,
+      "max_temp": 23.7,
+      "min_temp": 18.9,
+      "R_lag10": 144.1,
+      "MT_lag16": 28.6286,
+      "mT_lag13": 20.1
     }
   ]
 }

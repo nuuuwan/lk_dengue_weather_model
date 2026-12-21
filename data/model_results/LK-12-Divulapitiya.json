@@ -1,16 +1,7 @@
 {
   "region_id": "LK-12-Divulapitiya",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 28.5,
-      "max_temp": 34.3,
-      "min_temp": 24.4571,
-      "R_lag10": 8.2,
-      "MT_lag16": 28.9,
-      "mT_lag13": 22.5571
-    },
     {
       "week": "2026-04-13",
       "rainfall": 29.6,
@@ -334,6 +325,15 @@
       "R_lag10": 110.3,
       "MT_lag16": 29.6286,
       "mT_lag13": 23.8
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.1,
+      "max_temp": 29.3,
+      "min_temp": 24.0,
+      "R_lag10": 94.5,
+      "MT_lag16": 30.8714,
+      "mT_lag13": 23.3857
     }
   ]
 }

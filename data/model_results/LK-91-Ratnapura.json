@@ -1,16 +1,7 @@
 {
   "region_id": "LK-91-Ratnapura",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 72.4,
-      "max_temp": 30.4143,
-      "min_temp": 22.3429,
-      "R_lag10": 43.3,
-      "MT_lag16": 27.5,
-      "mT_lag13": 20.4143
-    },
     {
       "week": "2026-04-13",
       "rainfall": 41.3,
@@ -334,6 +325,15 @@
       "R_lag10": 225.4,
       "MT_lag16": 26.3286,
       "mT_lag13": 22.0
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 2.7,
+      "max_temp": 26.8,
+      "min_temp": 21.9,
+      "R_lag10": 145.5,
+      "MT_lag16": 28.0857,
+      "mT_lag13": 21.8
     }
   ]
 }

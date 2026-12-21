@@ -1,16 +1,7 @@
 {
   "region_id": "LK-42-Nanattan",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 9.2,
-      "max_temp": 33.5286,
-      "min_temp": 26.1714,
-      "R_lag10": 40.7,
-      "MT_lag16": 28.9,
-      "mT_lag13": 22.9429
-    },
     {
       "week": "2026-04-13",
       "rainfall": 9.3,
@@ -334,6 +325,15 @@
       "R_lag10": 46.0,
       "MT_lag16": 30.5429,
       "mT_lag13": 26.9143
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.8,
+      "max_temp": 29.6,
+      "min_temp": 24.1,
+      "R_lag10": 83.8,
+      "MT_lag16": 31.7143,
+      "mT_lag13": 27.8571
     }
   ]
 }

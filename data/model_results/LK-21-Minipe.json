@@ -1,16 +1,7 @@
 {
   "region_id": "LK-21-Minipe",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 11.9,
-      "max_temp": 33.2857,
-      "min_temp": 23.9143,
-      "R_lag10": 67.1,
-      "MT_lag16": 25.3,
-      "mT_lag13": 22.1714
-    },
     {
       "week": "2026-04-13",
       "rainfall": 13.4,
@@ -334,6 +325,15 @@
       "R_lag10": 71.9,
       "MT_lag16": 34.2571,
       "mT_lag13": 25.4
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 7.3,
+      "max_temp": 27.3,
+      "min_temp": 23.7,
+      "R_lag10": 109.7,
+      "MT_lag16": 35.8714,
+      "mT_lag13": 26.3714
     }
   ]
 }

@@ -1,16 +1,7 @@
 {
   "region_id": "LK-23-Ambagamuwa",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 46.3,
-      "max_temp": 28.4143,
-      "min_temp": 19.6286,
-      "R_lag10": 24.6,
-      "MT_lag16": 26.5,
-      "mT_lag13": 18.0429
-    },
     {
       "week": "2026-04-13",
       "rainfall": 33.6,
@@ -334,6 +325,15 @@
       "R_lag10": 95.1,
       "MT_lag16": 24.5857,
       "mT_lag13": 21.0286
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.1,
+      "max_temp": 25.2,
+      "min_temp": 19.7,
+      "R_lag10": 146.8,
+      "MT_lag16": 26.3,
+      "mT_lag13": 20.4714
     }
   ]
 }

@@ -1,16 +1,7 @@
 {
   "region_id": "LK-92-Ruwanwella",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 27.6,
-      "max_temp": 31.6571,
-      "min_temp": 22.1286,
-      "R_lag10": 44.9,
-      "MT_lag16": 28.3,
-      "mT_lag13": 20.7714
-    },
     {
       "week": "2026-04-13",
       "rainfall": 35.0,
@@ -334,6 +325,15 @@
       "R_lag10": 114.5,
       "MT_lag16": 27.1857,
       "mT_lag13": 21.6143
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.5,
+      "max_temp": 27.9,
+      "min_temp": 21.7,
+      "R_lag10": 106.6,
+      "MT_lag16": 28.7,
+      "mT_lag13": 21.2
     }
   ]
 }

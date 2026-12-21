@@ -1,16 +1,7 @@
 {
   "region_id": "LK-81-Haputhale",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 11.2,
-      "max_temp": 25.8429,
-      "min_temp": 15.9714,
-      "R_lag10": 49.2,
-      "MT_lag16": 20.2,
-      "mT_lag13": 14.9571
-    },
     {
       "week": "2026-04-13",
       "rainfall": 16.0,
@@ -334,6 +325,15 @@
       "R_lag10": 103.7,
       "MT_lag16": 26.4714,
       "mT_lag13": 17.2286
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 3.6,
+      "max_temp": 21.3,
+      "min_temp": 16.1,
+      "R_lag10": 107.8,
+      "MT_lag16": 27.1571,
+      "mT_lag13": 18.2429
     }
   ]
 }

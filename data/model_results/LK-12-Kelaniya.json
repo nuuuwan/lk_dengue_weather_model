@@ -1,16 +1,7 @@
 {
   "region_id": "LK-12-Kelaniya",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 20.2,
-      "max_temp": 32.2571,
-      "min_temp": 25.6143,
-      "R_lag10": 25.6,
-      "MT_lag16": 30.2,
-      "mT_lag13": 23.0571
-    },
     {
       "week": "2026-04-13",
       "rainfall": 30.5,
@@ -334,6 +325,15 @@
       "R_lag10": 67.5,
       "MT_lag16": 29.4714,
       "mT_lag13": 24.7
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 0.6,
+      "max_temp": 29.5,
+      "min_temp": 24.3,
+      "R_lag10": 94.9,
+      "MT_lag16": 30.1857,
+      "mT_lag13": 25.0571
     }
   ]
 }

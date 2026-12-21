@@ -1,16 +1,7 @@
 {
   "region_id": "LK-42-Manthai-West",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 10.4,
-      "max_temp": 34.7,
-      "min_temp": 25.5571,
-      "R_lag10": 16.2,
-      "MT_lag16": 29.1,
-      "mT_lag13": 22.6286
-    },
     {
       "week": "2026-04-13",
       "rainfall": 8.9,
@@ -334,6 +325,15 @@
       "R_lag10": 55.5,
       "MT_lag16": 32.9571,
       "mT_lag13": 26.7429
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.1,
+      "max_temp": 30.2,
+      "min_temp": 24.2,
+      "R_lag10": 74.0,
+      "MT_lag16": 34.3143,
+      "mT_lag13": 27.7286
     }
   ]
 }

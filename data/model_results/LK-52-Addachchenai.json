@@ -1,16 +1,7 @@
 {
   "region_id": "LK-52-Addachchenai",
-  "generated_date": "2026-12-20",
+  "generated_date": "2026-12-21",
   "weekly_features": [
-    {
-      "week": "2026-04-06",
-      "rainfall": 12.6,
-      "max_temp": 33.0,
-      "min_temp": 25.1857,
-      "R_lag10": 44.5,
-      "MT_lag16": 27.3,
-      "mT_lag13": 22.9714
-    },
     {
       "week": "2026-04-13",
       "rainfall": 14.6,
@@ -334,6 +325,15 @@
       "R_lag10": 35.2,
       "MT_lag16": 34.4857,
       "mT_lag13": 25.7429
+    },
+    {
+      "week": "2026-12-21",
+      "rainfall": 1.8,
+      "max_temp": 28.7,
+      "min_temp": 25.0,
+      "R_lag10": 72.0,
+      "MT_lag16": 34.5,
+      "mT_lag13": 25.9429
     }
   ]
 }
