@@ -1,6 +1,6 @@
 {
   "region_id": "LK-31-Habaraduwa",
-  "generated_date": "2026-12-21",
+  "generated_date": "2026-12-22",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 30.3571,
       "min_temp": 24.7714,
       "R_lag10": 68.3,
-      "MT_lag16": 28.8571,
+      "MT_lag16": 28.9333,
       "mT_lag13": 22.4143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 6.5,
-      "max_temp": 28.7,
-      "min_temp": 24.5,
+      "rainfall": 9.1,
+      "max_temp": 29.1,
+      "min_temp": 24.25,
       "R_lag10": 90.4,
       "MT_lag16": 29.8143,
       "mT_lag13": 25.1143
