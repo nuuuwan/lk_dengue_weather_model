@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Pasbage-Korale",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 28.1857,
       "min_temp": 18.2857,
       "R_lag10": 88.1,
-      "MT_lag16": 26.9167,
+      "MT_lag16": 26.78,
       "mT_lag13": 14.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 8.2,
-      "max_temp": 26.25,
-      "min_temp": 19.7,
+      "rainfall": 15.5,
+      "max_temp": 26.5667,
+      "min_temp": 19.8333,
       "R_lag10": 120.2,
       "MT_lag16": 26.0714,
       "mT_lag13": 20.2143

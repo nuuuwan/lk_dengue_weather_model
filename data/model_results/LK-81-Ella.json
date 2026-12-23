@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Ella",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 27.0,
       "min_temp": 17.1714,
       "R_lag10": 68.3,
-      "MT_lag16": 23.6667,
+      "MT_lag16": 23.62,
       "mT_lag13": 14.6286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 6.9,
-      "max_temp": 22.9,
-      "min_temp": 18.35,
+      "rainfall": 16.1,
+      "max_temp": 23.4667,
+      "min_temp": 17.9667,
       "R_lag10": 136.4,
       "MT_lag16": 28.4286,
       "mT_lag13": 19.7429

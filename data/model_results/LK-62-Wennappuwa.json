@@ -1,6 +1,6 @@
 {
   "region_id": "LK-62-Wennappuwa",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.3143,
       "min_temp": 24.6571,
       "R_lag10": 16.8,
-      "MT_lag16": 29.6833,
+      "MT_lag16": 29.64,
       "mT_lag13": 21.8714
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-21",
       "rainfall": 0.3,
-      "max_temp": 29.0,
-      "min_temp": 24.25,
+      "max_temp": 29.5667,
+      "min_temp": 24.2333,
       "R_lag10": 99.4,
       "MT_lag16": 30.4857,
       "mT_lag13": 25.0571

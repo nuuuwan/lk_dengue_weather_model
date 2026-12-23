@@ -1,6 +1,6 @@
 {
   "region_id": "LK-41-Kayts",
-  "generated_date": "2026-12-22",
+  "generated_date": "2026-12-23",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.8857,
       "min_temp": 27.9,
       "R_lag10": 8.9,
-      "MT_lag16": 28.0167,
+      "MT_lag16": 27.94,
       "mT_lag13": 23.0857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 1.4,
-      "max_temp": 28.6,
-      "min_temp": 25.25,
+      "rainfall": 1.5,
+      "max_temp": 28.7333,
+      "min_temp": 25.5,
       "R_lag10": 111.6,
       "MT_lag16": 31.6429,
       "mT_lag13": 28.3429
