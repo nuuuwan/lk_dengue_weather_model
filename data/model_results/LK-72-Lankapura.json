@@ -1,6 +1,6 @@
 {
   "region_id": "LK-72-Lankapura",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 34.6286,
       "min_temp": 24.8,
       "R_lag10": 49.4,
-      "MT_lag16": 28.08,
+      "MT_lag16": 28.225,
       "mT_lag13": 21.3143
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 1.2,
-      "max_temp": 28.9,
+      "rainfall": 11.6,
+      "max_temp": 28.525,
       "min_temp": 24.1,
       "R_lag10": 128.1,
       "MT_lag16": 36.9857,

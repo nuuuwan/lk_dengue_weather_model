@@ -1,6 +1,6 @@
 {
   "region_id": "LK-71-Nuwaragam-Palatha-East",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 34.8143,
       "min_temp": 24.4571,
       "R_lag10": 29.4,
-      "MT_lag16": 28.24,
+      "MT_lag16": 28.475,
       "mT_lag13": 21.1571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 1.3,
-      "max_temp": 28.6667,
-      "min_temp": 23.3333,
+      "rainfall": 5.8,
+      "max_temp": 28.525,
+      "min_temp": 23.45,
       "R_lag10": 98.9,
       "MT_lag16": 35.5857,
       "mT_lag13": 25.2571

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Mahiyanganaya",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 33.6714,
       "min_temp": 24.2571,
       "R_lag10": 58.7,
-      "MT_lag16": 27.46,
+      "MT_lag16": 27.325,
       "mT_lag13": 20.9286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 19.7,
-      "max_temp": 27.9333,
-      "min_temp": 23.0333,
+      "rainfall": 38.5,
+      "max_temp": 27.65,
+      "min_temp": 23.15,
       "R_lag10": 100.9,
       "MT_lag16": 36.6857,
       "mT_lag13": 26.9286

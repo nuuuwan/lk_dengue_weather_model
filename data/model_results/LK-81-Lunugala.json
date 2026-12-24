@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Lunugala",
-  "generated_date": "2026-12-23",
+  "generated_date": "2026-12-24",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 27.6429,
       "min_temp": 18.9714,
       "R_lag10": 58.9,
-      "MT_lag16": 22.84,
+      "MT_lag16": 22.85,
       "mT_lag13": 16.0857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 31.8,
-      "max_temp": 22.7333,
-      "min_temp": 18.3333,
+      "rainfall": 47.6,
+      "max_temp": 22.675,
+      "min_temp": 18.575,
       "R_lag10": 149.1,
       "MT_lag16": 29.5,
       "mT_lag13": 20.2714
