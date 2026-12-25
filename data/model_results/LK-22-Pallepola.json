@@ -1,6 +1,6 @@
 {
   "region_id": "LK-22-Pallepola",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.8429,
       "min_temp": 22.4,
       "R_lag10": 24.9,
-      "MT_lag16": 27.55,
+      "MT_lag16": 27.7333,
       "mT_lag13": 19.9286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 12.4,
-      "max_temp": 26.325,
-      "min_temp": 21.6,
+      "rainfall": 18.0,
+      "max_temp": 26.08,
+      "min_temp": 21.7,
       "R_lag10": 88.5,
       "MT_lag16": 31.7143,
       "mT_lag13": 22.6714

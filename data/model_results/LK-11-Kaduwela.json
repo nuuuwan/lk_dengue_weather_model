@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Kaduwela",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.2286,
       "min_temp": 24.1571,
       "R_lag10": 50.8,
-      "MT_lag16": 31.625,
+      "MT_lag16": 31.8667,
       "mT_lag13": 21.3
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 15.2,
-      "max_temp": 30.375,
-      "min_temp": 24.125,
+      "rainfall": 35.9,
+      "max_temp": 30.48,
+      "min_temp": 24.06,
       "R_lag10": 117.0,
       "MT_lag16": 30.4286,
       "mT_lag13": 23.9

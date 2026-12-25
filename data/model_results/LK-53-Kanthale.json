@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Kanthale",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 34.6714,
       "min_temp": 24.8714,
       "R_lag10": 22.4,
-      "MT_lag16": 28.625,
+      "MT_lag16": 28.5333,
       "mT_lag13": 21.7571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 3.8,
-      "max_temp": 28.375,
-      "min_temp": 24.4,
+      "rainfall": 6.0,
+      "max_temp": 28.36,
+      "min_temp": 24.48,
       "R_lag10": 134.6,
       "MT_lag16": 36.6857,
       "mT_lag13": 26.2143

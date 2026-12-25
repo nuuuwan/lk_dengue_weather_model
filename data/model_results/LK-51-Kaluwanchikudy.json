@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Kaluwanchikudy",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.3857,
       "min_temp": 25.5571,
       "R_lag10": 38.7,
-      "MT_lag16": 28.2,
+      "MT_lag16": 27.9333,
       "mT_lag13": 22.5857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 31.3,
-      "max_temp": 28.15,
-      "min_temp": 24.625,
+      "rainfall": 75.5,
+      "max_temp": 28.04,
+      "min_temp": 24.6,
       "R_lag10": 83.7,
       "MT_lag16": 33.3714,
       "mT_lag13": 25.8857

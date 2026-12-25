@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Vellaveli",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.8571,
       "min_temp": 24.8286,
       "R_lag10": 34.7,
-      "MT_lag16": 27.875,
+      "MT_lag16": 27.6333,
       "mT_lag13": 21.6286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 26.8,
-      "max_temp": 28.2,
-      "min_temp": 24.15,
+      "rainfall": 68.4,
+      "max_temp": 28.02,
+      "min_temp": 24.14,
       "R_lag10": 98.1,
       "MT_lag16": 34.6286,
       "mT_lag13": 25.4571

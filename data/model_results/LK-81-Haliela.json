@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Haliela",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 27.5,
       "min_temp": 17.4143,
       "R_lag10": 81.9,
-      "MT_lag16": 23.025,
+      "MT_lag16": 23.1667,
       "mT_lag13": 14.9286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 41.0,
-      "max_temp": 22.625,
-      "min_temp": 18.325,
+      "rainfall": 83.7,
+      "max_temp": 22.54,
+      "min_temp": 18.54,
       "R_lag10": 120.0,
       "MT_lag16": 29.0429,
       "mT_lag13": 20.3

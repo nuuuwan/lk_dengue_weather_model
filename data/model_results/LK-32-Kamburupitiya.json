@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Kamburupitiya",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 31.3429,
       "min_temp": 23.3857,
       "R_lag10": 45.8,
-      "MT_lag16": 30.55,
+      "MT_lag16": 30.8667,
       "mT_lag13": 21.0
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 41.8,
-      "max_temp": 30.2,
-      "min_temp": 23.475,
+      "rainfall": 61.2,
+      "max_temp": 29.72,
+      "min_temp": 23.5,
       "R_lag10": 124.9,
       "MT_lag16": 30.9571,
       "mT_lag13": 23.7

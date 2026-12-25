@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Batticaloa",
-  "generated_date": "2026-12-24",
+  "generated_date": "2026-12-25",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 32.4571,
       "min_temp": 25.9,
       "R_lag10": 49.1,
-      "MT_lag16": 28.3,
+      "MT_lag16": 28.0,
       "mT_lag13": 22.8286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 28.6,
-      "max_temp": 28.05,
-      "min_temp": 25.475,
+      "rainfall": 81.0,
+      "max_temp": 27.88,
+      "min_temp": 25.32,
       "R_lag10": 102.4,
       "MT_lag16": 33.5286,
       "mT_lag13": 26.8286
