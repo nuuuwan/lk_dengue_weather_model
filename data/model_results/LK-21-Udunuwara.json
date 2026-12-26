@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Udunuwara",
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 31.0714,
       "min_temp": 20.4286,
       "R_lag10": 25.4,
-      "MT_lag16": 28.1333,
+      "MT_lag16": 28.0,
       "mT_lag13": 17.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 20.0,
-      "max_temp": 27.14,
-      "min_temp": 21.04,
+      "rainfall": 22.3,
+      "max_temp": 27.2833,
+      "min_temp": 20.9833,
       "R_lag10": 121.8,
       "MT_lag16": 29.1857,
       "mT_lag13": 21.1857

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-82-Madulla",
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 33.2714,
       "min_temp": 23.3286,
       "R_lag10": 71.7,
-      "MT_lag16": 28.0333,
+      "MT_lag16": 27.75,
       "mT_lag13": 20.6286
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 108.2,
-      "max_temp": 27.24,
+      "rainfall": 112.8,
+      "max_temp": 27.35,
       "min_temp": 23.0,
       "R_lag10": 87.7,
       "MT_lag16": 35.5,

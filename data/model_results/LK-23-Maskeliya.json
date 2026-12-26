@@ -1,6 +1,6 @@
 {
   "region_id": "LK-23-Maskeliya",
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 24.9857,
       "min_temp": 17.4286,
       "R_lag10": 69.8,
-      "MT_lag16": 23.3,
+      "MT_lag16": 23.2,
       "mT_lag13": 14.0714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 70.9,
-      "max_temp": 22.58,
-      "min_temp": 17.32,
+      "rainfall": 92.0,
+      "max_temp": 22.5167,
+      "min_temp": 17.4667,
       "R_lag10": 157.5,
       "MT_lag16": 23.0714,
       "mT_lag13": 18.4143

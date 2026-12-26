@@ -1,6 +1,6 @@
 {
   "region_id": "LK-81-Badulla",
-  "generated_date": "2026-12-25",
+  "generated_date": "2026-12-26",
   "weekly_features": [
     {
       "week": "2026-04-13",
@@ -8,7 +8,7 @@
       "max_temp": 27.2857,
       "min_temp": 18.1429,
       "R_lag10": 68.1,
-      "MT_lag16": 23.1667,
+      "MT_lag16": 22.75,
       "mT_lag13": 15.2857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-21",
-      "rainfall": 73.8,
-      "max_temp": 23.14,
-      "min_temp": 19.14,
+      "rainfall": 81.6,
+      "max_temp": 23.35,
+      "min_temp": 19.15,
       "R_lag10": 122.8,
       "MT_lag16": 29.0143,
       "mT_lag13": 20.2429
