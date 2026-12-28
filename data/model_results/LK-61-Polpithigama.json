@@ -1,16 +1,7 @@
 {
   "region_id": "LK-61-Polpithigama",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 27.4,
-      "max_temp": 33.9,
-      "min_temp": 23.7571,
-      "R_lag10": 23.4,
-      "MT_lag16": 28.4,
-      "mT_lag13": 21.2143
-    },
     {
       "week": "2026-04-20",
       "rainfall": 48.6,
@@ -334,6 +325,15 @@
       "R_lag10": 90.3,
       "MT_lag16": 34.5,
       "mT_lag13": 23.7571
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 2.1,
+      "max_temp": 29.6,
+      "min_temp": 23.8,
+      "R_lag10": 145.9,
+      "MT_lag16": 35.1857,
+      "mT_lag13": 24.0857
     }
   ]
 }

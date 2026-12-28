@@ -1,16 +1,7 @@
 {
   "region_id": "LK-23-Kotagala",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 65.9,
-      "max_temp": 24.8143,
-      "min_temp": 15.9571,
-      "R_lag10": 108.8,
-      "MT_lag16": 23.8,
-      "mT_lag13": 12.8714
-    },
     {
       "week": "2026-04-20",
       "rainfall": 82.4,
@@ -334,6 +325,15 @@
       "R_lag10": 173.3,
       "MT_lag16": 23.4,
       "mT_lag13": 17.9571
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 7.3,
+      "max_temp": 24.5,
+      "min_temp": 17.7,
+      "R_lag10": 159.9,
+      "MT_lag16": 23.0857,
+      "mT_lag13": 16.3571
     }
   ]
 }

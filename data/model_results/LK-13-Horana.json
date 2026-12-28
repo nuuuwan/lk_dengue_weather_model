@@ -1,16 +1,7 @@
 {
   "region_id": "LK-13-Horana",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 64.2,
-      "max_temp": 32.0429,
-      "min_temp": 23.4714,
-      "R_lag10": 81.1,
-      "MT_lag16": 31.1,
-      "mT_lag13": 21.0286
-    },
     {
       "week": "2026-04-20",
       "rainfall": 81.6,
@@ -334,6 +325,15 @@
       "R_lag10": 115.7,
       "MT_lag16": 30.0286,
       "mT_lag13": 23.0857
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 7.2,
+      "max_temp": 32.1,
+      "min_temp": 23.3,
+      "R_lag10": 211.9,
+      "MT_lag16": 29.8429,
+      "mT_lag13": 23.8571
     }
   ]
 }

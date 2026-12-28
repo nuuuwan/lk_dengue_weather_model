@@ -1,16 +1,7 @@
 {
   "region_id": "LK-22-Wilgamuwa",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 10.6,
-      "max_temp": 34.4286,
-      "min_temp": 23.1286,
-      "R_lag10": 93.7,
-      "MT_lag16": 27.9,
-      "mT_lag13": 20.7857
-    },
     {
       "week": "2026-04-20",
       "rainfall": 60.8,
@@ -334,6 +325,15 @@
       "R_lag10": 99.9,
       "MT_lag16": 36.8286,
       "mT_lag13": 27.0857
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 11.1,
+      "max_temp": 29.6,
+      "min_temp": 23.7,
+      "R_lag10": 109.3,
+      "MT_lag16": 36.6857,
+      "mT_lag13": 24.6286
     }
   ]
 }

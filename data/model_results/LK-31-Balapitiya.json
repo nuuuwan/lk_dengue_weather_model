@@ -1,16 +1,7 @@
 {
   "region_id": "LK-31-Balapitiya",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 26.5,
-      "max_temp": 30.5143,
-      "min_temp": 24.5714,
-      "R_lag10": 50.7,
-      "MT_lag16": 29.7,
-      "mT_lag13": 22.3
-    },
     {
       "week": "2026-04-20",
       "rainfall": 72.9,
@@ -334,6 +325,15 @@
       "R_lag10": 89.5,
       "MT_lag16": 29.7571,
       "mT_lag13": 25.1429
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 3.6,
+      "max_temp": 30.5,
+      "min_temp": 24.3,
+      "R_lag10": 164.1,
+      "MT_lag16": 29.7714,
+      "mT_lag13": 24.8714
     }
   ]
 }

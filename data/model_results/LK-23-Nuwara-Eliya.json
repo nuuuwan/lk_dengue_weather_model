@@ -1,16 +1,7 @@
 {
   "region_id": "LK-23-Nuwara-Eliya",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 25.8,
-      "max_temp": 22.9714,
-      "min_temp": 12.5143,
-      "R_lag10": 49.6,
-      "MT_lag16": 19.9,
-      "mT_lag13": 9.5571
-    },
     {
       "week": "2026-04-20",
       "rainfall": 15.5,
@@ -334,6 +325,15 @@
       "R_lag10": 114.5,
       "MT_lag16": 20.3571,
       "mT_lag13": 14.3429
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 1.7,
+      "max_temp": 21.5,
+      "min_temp": 14.4,
+      "R_lag10": 163.1,
+      "MT_lag16": 20.1857,
+      "mT_lag13": 12.7429
     }
   ]
 }

@@ -1,16 +1,7 @@
 {
   "region_id": "LK-71-Palagala",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 15.8,
-      "max_temp": 33.9286,
-      "min_temp": 24.0857,
-      "R_lag10": 26.4,
-      "MT_lag16": 27.5,
-      "mT_lag13": 21.2
-    },
     {
       "week": "2026-04-20",
       "rainfall": 28.2,
@@ -334,6 +325,15 @@
       "R_lag10": 84.2,
       "MT_lag16": 35.2143,
       "mT_lag13": 24.3
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 3.2,
+      "max_temp": 28.3,
+      "min_temp": 23.9,
+      "R_lag10": 98.8,
+      "MT_lag16": 35.8143,
+      "mT_lag13": 24.3714
     }
   ]
 }

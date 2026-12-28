@@ -1,16 +1,7 @@
 {
   "region_id": "LK-51-Kattankudy",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 13.7,
-      "max_temp": 31.9429,
-      "min_temp": 26.1714,
-      "R_lag10": 42.4,
-      "MT_lag16": 27.2,
-      "mT_lag13": 23.3571
-    },
     {
       "week": "2026-04-20",
       "rainfall": 10.6,
@@ -334,6 +325,15 @@
       "R_lag10": 91.8,
       "MT_lag16": 32.6143,
       "mT_lag13": 26.6286
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 6.5,
+      "max_temp": 28.9,
+      "min_temp": 25.6,
+      "R_lag10": 95.1,
+      "MT_lag16": 32.9857,
+      "mT_lag13": 26.4857
     }
   ]
 }

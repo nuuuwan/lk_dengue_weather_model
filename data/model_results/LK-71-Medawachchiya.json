@@ -1,16 +1,7 @@
 {
   "region_id": "LK-71-Medawachchiya",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 9.6,
-      "max_temp": 35.3,
-      "min_temp": 24.5857,
-      "R_lag10": 8.7,
-      "MT_lag16": 27.7,
-      "mT_lag13": 21.1286
-    },
     {
       "week": "2026-04-20",
       "rainfall": 17.8,
@@ -334,6 +325,15 @@
       "R_lag10": 119.0,
       "MT_lag16": 36.9714,
       "mT_lag13": 26.2857
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 2.9,
+      "max_temp": 29.2,
+      "min_temp": 24.0,
+      "R_lag10": 124.6,
+      "MT_lag16": 36.8714,
+      "mT_lag13": 24.9857
     }
   ]
 }

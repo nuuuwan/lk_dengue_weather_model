@@ -1,16 +1,7 @@
 {
   "region_id": "LK-32-Pasgoda",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 30.4,
-      "max_temp": 30.1429,
-      "min_temp": 22.2857,
-      "R_lag10": 55.2,
-      "MT_lag16": 28.5,
-      "mT_lag13": 20.0429
-    },
     {
       "week": "2026-04-20",
       "rainfall": 68.6,
@@ -334,6 +325,15 @@
       "R_lag10": 117.7,
       "MT_lag16": 28.4143,
       "mT_lag13": 22.3571
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 3.4,
+      "max_temp": 30.2,
+      "min_temp": 22.8,
+      "R_lag10": 131.3,
+      "MT_lag16": 28.8857,
+      "mT_lag13": 22.6
     }
   ]
 }

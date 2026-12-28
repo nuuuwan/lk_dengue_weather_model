@@ -1,16 +1,7 @@
 {
   "region_id": "LK-61-Bingiriya",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 29.8,
-      "max_temp": 33.9429,
-      "min_temp": 24.1857,
-      "R_lag10": 27.5,
-      "MT_lag16": 29.4,
-      "mT_lag13": 21.4714
-    },
     {
       "week": "2026-04-20",
       "rainfall": 56.3,
@@ -334,6 +325,15 @@
       "R_lag10": 98.7,
       "MT_lag16": 33.2286,
       "mT_lag13": 24.1571
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 1.9,
+      "max_temp": 30.7,
+      "min_temp": 24.2,
+      "R_lag10": 178.5,
+      "MT_lag16": 33.2857,
+      "mT_lag13": 24.4286
     }
   ]
 }

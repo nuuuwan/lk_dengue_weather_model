@@ -1,16 +1,7 @@
 {
   "region_id": "LK-31-Niyagama",
-  "generated_date": "2026-12-27",
+  "generated_date": "2026-12-28",
   "weekly_features": [
-    {
-      "week": "2026-04-13",
-      "rainfall": 31.6,
-      "max_temp": 32.0571,
-      "min_temp": 23.7143,
-      "R_lag10": 43.8,
-      "MT_lag16": 30.9,
-      "mT_lag13": 21.5571
-    },
     {
       "week": "2026-04-20",
       "rainfall": 67.9,
@@ -334,6 +325,15 @@
       "R_lag10": 131.6,
       "MT_lag16": 30.5857,
       "mT_lag13": 23.6714
+    },
+    {
+      "week": "2026-12-28",
+      "rainfall": 5.1,
+      "max_temp": 32.8,
+      "min_temp": 24.5,
+      "R_lag10": 193.2,
+      "MT_lag16": 30.5286,
+      "mT_lag13": 24.3
     }
   ]
 }
