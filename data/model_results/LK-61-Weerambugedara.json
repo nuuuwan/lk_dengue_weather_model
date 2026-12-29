@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Weerambugedara",
-  "generated_date": "2026-12-28",
+  "generated_date": "2026-12-29",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.1143,
       "min_temp": 23.7143,
       "R_lag10": 4.6,
-      "MT_lag16": 29.0,
+      "MT_lag16": 29.0333,
       "mT_lag13": 19.5
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 0.9,
-      "max_temp": 30.7,
-      "min_temp": 24.0,
+      "rainfall": 24.2,
+      "max_temp": 30.75,
+      "min_temp": 23.85,
       "R_lag10": 195.8,
       "MT_lag16": 33.8857,
       "mT_lag13": 23.8857

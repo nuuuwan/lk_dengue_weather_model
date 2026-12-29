@@ -1,6 +1,6 @@
 {
   "region_id": "LK-71-Nochchiyagama",
-  "generated_date": "2026-12-28",
+  "generated_date": "2026-12-29",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 34.6143,
       "min_temp": 24.2429,
       "R_lag10": 8.5,
-      "MT_lag16": 29.0857,
+      "MT_lag16": 29.1,
       "mT_lag13": 20.0857
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 6.6,
-      "max_temp": 30.0,
-      "min_temp": 23.7,
+      "rainfall": 37.2,
+      "max_temp": 28.55,
+      "min_temp": 23.25,
       "R_lag10": 126.8,
       "MT_lag16": 34.8286,
       "mT_lag13": 25.0714

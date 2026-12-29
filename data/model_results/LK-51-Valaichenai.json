@@ -1,6 +1,6 @@
 {
   "region_id": "LK-51-Valaichenai",
-  "generated_date": "2026-12-28",
+  "generated_date": "2026-12-29",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.3,
       "min_temp": 24.6,
       "R_lag10": 29.9,
-      "MT_lag16": 27.8286,
+      "MT_lag16": 27.9333,
       "mT_lag13": 20.2
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 8.7,
-      "max_temp": 28.6,
-      "min_temp": 24.5,
+      "rainfall": 24.6,
+      "max_temp": 28.35,
+      "min_temp": 24.55,
       "R_lag10": 154.8,
       "MT_lag16": 35.6714,
       "mT_lag13": 24.8571
