@@ -1,6 +1,6 @@
 {
   "region_id": "LK-72-Medirigiriya",
-  "generated_date": "2026-12-29",
+  "generated_date": "2026-12-30",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 34.3,
       "min_temp": 25.0,
       "R_lag10": 17.4,
-      "MT_lag16": 27.9667,
+      "MT_lag16": 27.96,
       "mT_lag13": 20.2714
     },
     {
@@ -328,8 +328,8 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 26.1,
-      "max_temp": 28.7,
+      "rainfall": 40.8,
+      "max_temp": 28.4667,
       "min_temp": 24.4,
       "R_lag10": 97.9,
       "MT_lag16": 36.1714,

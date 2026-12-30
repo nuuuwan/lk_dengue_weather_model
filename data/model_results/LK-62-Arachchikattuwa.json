@@ -1,6 +1,6 @@
 {
   "region_id": "LK-62-Arachchikattuwa",
-  "generated_date": "2026-12-29",
+  "generated_date": "2026-12-30",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 32.5,
-      "max_temp": 30.0,
-      "min_temp": 24.4,
+      "rainfall": 35.9,
+      "max_temp": 29.7667,
+      "min_temp": 24.4667,
       "R_lag10": 175.4,
       "MT_lag16": 31.4714,
       "mT_lag13": 25.7857

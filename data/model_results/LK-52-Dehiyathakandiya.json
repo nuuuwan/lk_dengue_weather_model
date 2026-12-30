@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Dehiyathakandiya",
-  "generated_date": "2026-12-29",
+  "generated_date": "2026-12-30",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 32.6857,
       "min_temp": 24.2429,
       "R_lag10": 35.5,
-      "MT_lag16": 27.7333,
+      "MT_lag16": 27.84,
       "mT_lag13": 19.9571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 26.8,
-      "max_temp": 28.25,
-      "min_temp": 24.15,
+      "rainfall": 44.9,
+      "max_temp": 27.9667,
+      "min_temp": 24.0,
       "R_lag10": 120.8,
       "MT_lag16": 35.7143,
       "mT_lag13": 24.9
