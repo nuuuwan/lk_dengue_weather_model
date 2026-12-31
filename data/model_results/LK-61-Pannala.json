@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Pannala",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 34.2429,
       "min_temp": 24.0143,
       "R_lag10": 4.5,
-      "MT_lag16": 30.06,
+      "MT_lag16": 30.2,
       "mT_lag13": 20.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 21.8,
-      "max_temp": 30.8,
-      "min_temp": 24.1667,
+      "rainfall": 22.1,
+      "max_temp": 30.85,
+      "min_temp": 24.4,
       "R_lag10": 188.8,
       "MT_lag16": 32.4571,
       "mT_lag13": 24.3429

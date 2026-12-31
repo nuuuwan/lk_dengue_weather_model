@@ -1,6 +1,6 @@
 {
   "region_id": "LK-61-Ganewatta",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.3143,
       "min_temp": 24.1429,
       "R_lag10": 7.0,
-      "MT_lag16": 28.84,
+      "MT_lag16": 28.8,
       "mT_lag13": 19.6571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 23.9,
-      "max_temp": 29.5,
-      "min_temp": 24.0333,
+      "rainfall": 24.5,
+      "max_temp": 29.425,
+      "min_temp": 24.175,
       "R_lag10": 167.1,
       "MT_lag16": 35.1,
       "mT_lag13": 24.3286

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-92-Deraniyagala",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 31.2,
       "min_temp": 20.9571,
       "R_lag10": 47.9,
-      "MT_lag16": 28.9,
+      "MT_lag16": 29.05,
       "mT_lag13": 16.0143
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 42.6,
-      "max_temp": 29.2,
-      "min_temp": 21.3333,
+      "rainfall": 45.3,
+      "max_temp": 29.6,
+      "min_temp": 21.425,
       "R_lag10": 209.7,
       "MT_lag16": 27.7857,
       "mT_lag13": 21.1429

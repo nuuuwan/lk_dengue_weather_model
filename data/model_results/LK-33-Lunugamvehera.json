@@ -1,6 +1,6 @@
 {
   "region_id": "LK-33-Lunugamvehera",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 32.2143,
       "min_temp": 24.2429,
       "R_lag10": 37.1,
-      "MT_lag16": 29.86,
+      "MT_lag16": 29.7,
       "mT_lag13": 21.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 43.3,
-      "max_temp": 30.5,
-      "min_temp": 24.5667,
+      "rainfall": 45.1,
+      "max_temp": 30.375,
+      "min_temp": 24.7,
       "R_lag10": 76.8,
       "MT_lag16": 36.1286,
       "mT_lag13": 25.3

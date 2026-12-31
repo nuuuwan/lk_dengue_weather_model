@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Ganga-Ihala-Korale",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 29.1857,
       "min_temp": 19.4429,
       "R_lag10": 21.6,
-      "MT_lag16": 25.7,
+      "MT_lag16": 25.525,
       "mT_lag13": 14.8143
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-28",
       "rainfall": 55.7,
-      "max_temp": 27.2667,
-      "min_temp": 20.6667,
+      "max_temp": 27.125,
+      "min_temp": 20.775,
       "R_lag10": 153.6,
       "MT_lag16": 27.3286,
       "mT_lag13": 19.1714

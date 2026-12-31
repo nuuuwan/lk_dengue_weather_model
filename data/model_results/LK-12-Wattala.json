@@ -1,6 +1,6 @@
 {
   "region_id": "LK-12-Wattala",
-  "generated_date": "2026-12-30",
+  "generated_date": "2026-12-31",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 32.1571,
       "min_temp": 24.5429,
       "R_lag10": 7.9,
-      "MT_lag16": 30.68,
+      "MT_lag16": 31.1,
       "mT_lag13": 21.5571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 22.8,
-      "max_temp": 31.4,
-      "min_temp": 24.4,
+      "rainfall": 24.5,
+      "max_temp": 31.575,
+      "min_temp": 24.65,
       "R_lag10": 202.9,
       "MT_lag16": 30.2429,
       "mT_lag13": 24.8714
