@@ -4,7 +4,7 @@ Dengue outbreak weather-risk model for Sri Lanka MOH regions.
 
 > 📖 **Methodology:** [README.methodology.md](README.methodology.md)
 
-_Last updated: 31 December 2026 · 333 regions with model results._
+_Last updated: 1 January 2027 · 333 regions with model results._
 
 ---
 
@@ -26,17 +26,17 @@ Sorted by composite weather-risk score (descending).
 
 | Region | District | Risk Score | Rainfall mm (−10w) | Max Temp °C (−16w) | Min Temp °C (−13w) |
 |---|---|---:|---:|---:|---:|
-| Chankanai | LK-41 | 2.69 | 166.2 | 33.8 | 27.8 |
 | Sandilipay | LK-41 | 2.69 | 166.2 | 33.8 | 27.8 |
+| Chankanai | LK-41 | 2.69 | 166.2 | 33.8 | 27.8 |
 | Narammala | LK-61 | 2.30 | 226.3 | 32.8 | 23.8 |
 | Kobeigane | LK-61 | 2.21 | 191.6 | 34.3 | 24.7 |
 | Alawwa | LK-61 | 2.19 | 231.6 | 32.0 | 23.9 |
-| Tellipalai | LK-41 | 2.14 | 141.7 | 34.2 | 27.7 |
-| Kuliyapitiya | LK-61 | 2.14 | 199.2 | 33.6 | 24.6 |
 | Kayts | LK-41 | 2.14 | 164.3 | 31.9 | 28.1 |
+| Kuliyapitiya | LK-61 | 2.14 | 199.2 | 33.6 | 24.6 |
+| Tellipalai | LK-41 | 2.14 | 141.7 | 34.2 | 27.7 |
 | Katupotha | LK-61 | 2.13 | 190.0 | 34.7 | 24.3 |
-| Karaveddy | LK-41 | 2.06 | 139.0 | 34.5 | 27.6 |
 | Panduwasnuwara | LK-61 | 2.06 | 187.6 | 34.3 | 24.6 |
+| Karaveddy | LK-41 | 2.06 | 139.0 | 34.5 | 27.6 |
 | Gampaha | LK-12 | 1.99 | 227.6 | 31.1 | 24.3 |
 | Manthai East | LK-44 | 1.98 | 141.6 | 36.8 | 25.4 |
 | Kopay | LK-41 | 1.95 | 159.5 | 32.9 | 27.2 |
@@ -74,8 +74,8 @@ Composite weather-risk score vs reported cases/100k (333 regions with available 
 
 | Region | District | Risk Score | Cases/100k |
 |---|---|---:|---:|
-| Chankanai | Jaffna | 2.69 | 0.0 |
 | Sandilipay | Jaffna | 2.69 | 0.0 |
+| Chankanai | Jaffna | 2.69 | 0.0 |
 | Narammala | Kurunegala | 2.30 | 0.0 |
 | Kobeigane | Kurunegala | 2.21 | 0.0 |
 | Alawwa | Kurunegala | 2.19 | 0.0 |

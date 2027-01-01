@@ -1,6 +1,6 @@
 {
   "region_id": "LK-32-Weligama",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 31.5857,
       "min_temp": 24.0714,
       "R_lag10": 27.6,
-      "MT_lag16": 28.825,
+      "MT_lag16": 28.2333,
       "mT_lag13": 21.3714
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 41.0,
-      "max_temp": 31.175,
-      "min_temp": 24.1,
+      "rainfall": 43.6,
+      "max_temp": 31.26,
+      "min_temp": 24.06,
       "R_lag10": 138.5,
       "MT_lag16": 30.9571,
       "mT_lag13": 24.6143

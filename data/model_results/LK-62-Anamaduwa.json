@@ -1,6 +1,6 @@
 {
   "region_id": "LK-62-Anamaduwa",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.6429,
       "min_temp": 24.1714,
       "R_lag10": 15.7,
-      "MT_lag16": 28.775,
+      "MT_lag16": 28.6667,
       "mT_lag13": 19.7857
     },
     {
@@ -330,7 +330,7 @@
       "week": "2026-12-28",
       "rainfall": 44.9,
       "max_temp": 29.5,
-      "min_temp": 24.1,
+      "min_temp": 24.02,
       "R_lag10": 176.2,
       "MT_lag16": 33.7,
       "mT_lag13": 25.1

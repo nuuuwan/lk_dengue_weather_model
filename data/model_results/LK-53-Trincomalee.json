@@ -1,6 +1,6 @@
 {
   "region_id": "LK-53-Trincomalee",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.0143,
       "min_temp": 26.0286,
       "R_lag10": 16.0,
-      "MT_lag16": 27.6,
+      "MT_lag16": 28.3,
       "mT_lag13": 22.6857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-28",
       "rainfall": 59.3,
-      "max_temp": 28.0,
-      "min_temp": 24.975,
+      "max_temp": 28.18,
+      "min_temp": 25.22,
       "R_lag10": 116.1,
       "MT_lag16": 34.9143,
       "mT_lag13": 25.0714

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-21-Kandy-Four-Gravets-&-Gangawata-Korale",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 29.5571,
       "min_temp": 19.4571,
       "R_lag10": 16.6,
-      "MT_lag16": 25.55,
+      "MT_lag16": 25.4333,
       "mT_lag13": 15.4429
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 28.7,
+      "rainfall": 30.6,
       "max_temp": 27.0,
-      "min_temp": 20.825,
+      "min_temp": 20.7,
       "R_lag10": 129.4,
       "MT_lag16": 28.5857,
       "mT_lag13": 19.3429

@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Ampara",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 31.9857,
       "min_temp": 24.6143,
       "R_lag10": 33.3,
-      "MT_lag16": 27.925,
+      "MT_lag16": 28.2333,
       "mT_lag13": 21.2286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 45.1,
-      "max_temp": 28.525,
-      "min_temp": 24.425,
+      "rainfall": 50.1,
+      "max_temp": 28.54,
+      "min_temp": 24.4,
       "R_lag10": 125.8,
       "MT_lag16": 35.7286,
       "mT_lag13": 25.7429

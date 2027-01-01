@@ -1,6 +1,6 @@
 {
   "region_id": "LK-82-Kataragama",
-  "generated_date": "2026-12-31",
+  "generated_date": "2027-01-01",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 33.0714,
       "min_temp": 23.3714,
       "R_lag10": 31.0,
-      "MT_lag16": 30.5,
+      "MT_lag16": 30.1,
       "mT_lag13": 21.0286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 46.5,
-      "max_temp": 30.425,
-      "min_temp": 24.1,
+      "rainfall": 46.8,
+      "max_temp": 30.56,
+      "min_temp": 24.24,
       "R_lag10": 86.4,
       "MT_lag16": 36.6857,
       "mT_lag13": 24.4286
