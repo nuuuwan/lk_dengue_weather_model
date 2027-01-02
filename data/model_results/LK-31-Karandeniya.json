@@ -1,6 +1,6 @@
 {
   "region_id": "LK-31-Karandeniya",
-  "generated_date": "2027-01-01",
+  "generated_date": "2027-01-02",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 31.8857,
       "min_temp": 23.3571,
       "R_lag10": 49.6,
-      "MT_lag16": 28.9333,
+      "MT_lag16": 29.15,
       "mT_lag13": 20.3286
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 53.3,
-      "max_temp": 30.96,
-      "min_temp": 23.94,
+      "rainfall": 56.3,
+      "max_temp": 31.0667,
+      "min_temp": 23.8333,
       "R_lag10": 168.3,
       "MT_lag16": 30.2,
       "mT_lag13": 24.1714

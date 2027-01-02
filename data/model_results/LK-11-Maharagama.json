@@ -1,6 +1,6 @@
 {
   "region_id": "LK-11-Maharagama",
-  "generated_date": "2027-01-01",
+  "generated_date": "2027-01-02",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 32.8429,
       "min_temp": 24.9857,
       "R_lag10": 16.8,
-      "MT_lag16": 32.2,
+      "MT_lag16": 33.05,
       "mT_lag13": 21.8857
     },
     {
@@ -329,8 +329,8 @@
     {
       "week": "2026-12-28",
       "rainfall": 28.4,
-      "max_temp": 31.14,
-      "min_temp": 24.82,
+      "max_temp": 31.35,
+      "min_temp": 24.8167,
       "R_lag10": 177.2,
       "MT_lag16": 30.2429,
       "mT_lag13": 25.1143

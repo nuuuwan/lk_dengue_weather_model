@@ -4,7 +4,7 @@ Dengue outbreak weather-risk model for Sri Lanka MOH regions.
 
 > 📖 **Methodology:** [README.methodology.md](README.methodology.md)
 
-_Last updated: 1 January 2027 · 333 regions with model results._
+_Last updated: 2 January 2027 · 333 regions with model results._
 
 ---
 

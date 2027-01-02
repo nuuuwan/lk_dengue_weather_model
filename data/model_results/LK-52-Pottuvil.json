@@ -1,6 +1,6 @@
 {
   "region_id": "LK-52-Pottuvil",
-  "generated_date": "2027-01-01",
+  "generated_date": "2027-01-02",
   "weekly_features": [
     {
       "week": "2026-04-20",
@@ -8,7 +8,7 @@
       "max_temp": 31.0143,
       "min_temp": 24.3571,
       "R_lag10": 32.2,
-      "MT_lag16": 28.4667,
+      "MT_lag16": 28.2,
       "mT_lag13": 21.4571
     },
     {
@@ -328,9 +328,9 @@
     },
     {
       "week": "2026-12-28",
-      "rainfall": 43.2,
-      "max_temp": 28.94,
-      "min_temp": 24.42,
+      "rainfall": 46.4,
+      "max_temp": 29.0667,
+      "min_temp": 24.4833,
       "R_lag10": 107.3,
       "MT_lag16": 34.9286,
       "mT_lag13": 25.1857
